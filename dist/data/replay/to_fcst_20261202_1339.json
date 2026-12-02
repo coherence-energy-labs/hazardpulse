@@ -1,0 +1,3057 @@
+{
+  "forecast_id": "to_fcst_20261202_1339",
+  "hazard": "tornado",
+  "issued_at": "2026-12-02T13:39:59Z",
+  "model_version": "tornado_v3-05a06c843c87",
+  "forecast_horizon_hours": 24,
+  "scoring_tier": "tier1_v3",
+  "scoring_tier_label": "v3 storm model (LightGBM on ProbSevere storm attributes, NWS warning state)",
+  "coherence_source": "hrrr",
+  "n_active_storms": 7,
+  "top_probability": 0.0004,
+  "source_artifacts": [
+    "/data/live-tornadoes.json",
+    "/data/tornado-storms.geojson"
+  ],
+  "storms": [
+    {
+      "storm_id": "91262",
+      "lat": 31.8229,
+      "lon": -117.6821,
+      "motion_east": 1.5,
+      "motion_south": -5.0,
+      "valid_time": "20261202_133632 UTC",
+      "tornado_probability": 0.0004,
+      "risk_band": "minimal",
+      "ps_tor": 0.0,
+      "ps": 0.0,
+      "mucape": 1006.0,
+      "ebshear": 12.0,
+      "srh01": 28.0,
+      "maxllaz": 0.001,
+      "mesh": 0.0,
+      "flash_rate": 0.0,
+      "top_features": [
+        {
+          "name": "NOAA ProbTor",
+          "value": 0.0,
+          "log_odds": -1.1232
+        },
+        {
+          "name": "wet-bulb zero height",
+          "value": 6.9,
+          "log_odds": 1.0005
+        },
+        {
+          "name": "effective bulk shear",
+          "value": 12.0,
+          "log_odds": -0.5972
+        },
+        {
+          "name": "mixed-layer CIN",
+          "value": 0.0,
+          "log_odds": 0.5279
+        },
+        {
+          "name": "low-level rotation (max azimuthal shear)",
+          "value": 0.001,
+          "log_odds": -0.5195
+        }
+      ],
+      "model_scores": {
+        "v3_p60": 0.00010038266438326921,
+        "calibrated": true,
+        "model": "v3_w"
+      },
+      "coherence_score": 0.0,
+      "coherence_diagnostics": {
+        "tau": 2.025404691696167,
+        "grad_tau": 0.3215274214744568,
+        "torsion": 0.04636475071310997,
+        "alignment": 0.7366621494293213,
+        "S_field": 0.48109111189842224,
+        "Gamma_field": 0.20689108967781067,
+        "S_over_Gamma": 2.3253350257873535,
+        "Da": 12.018044471740723,
+        "E_coh": 0.7077748775482178,
+        "singularity_count": 3.0,
+        "singularity_conditions_met": 3,
+        "singularity_detail": {
+          "s_over_gamma": true,
+          "high_gradient": false,
+          "high_torsion": false,
+          "positive_alignment": true,
+          "high_damkohler": true
+        }
+      },
+      "scoring_tier": "tier1_v3",
+      "coherence_source": "hrrr",
+      "model_version": "tornado_v3-05a06c843c87",
+      "track_length": 1,
+      "confidence_lo": 0.0002,
+      "confidence_hi": 0.0004,
+      "v3": {
+        "event": "a tornado report within 10 km of this storm's tracked radar polygon",
+        "probability_60min": 0.00010038266438326921,
+        "probability_30min": 1.913675799927899e-05,
+        "probability_90min": 0.00010038266438326921,
+        "probability_ef2plus_60min": 7.303892939087058e-07,
+        "probability_band_60min": [
+          9.88e-05,
+          0.00014371
+        ],
+        "probability_band_60min_kind": "Venn-Abers pair (not a coverage interval)",
+        "model": "v3_w",
+        "nws_warning": {
+          "active": false,
+          "minutes_since_issue": null
+        },
+        "nws_feed_error": null,
+        "hrrr_analysis": null,
+        "coherence_clipped": [
+          "p90"
+        ],
+        "drivers": [
+          {
+            "input": "p_ps_tor",
+            "label": "NOAA ProbTor",
+            "value": 0.0,
+            "log_odds": -1.1232
+          },
+          {
+            "input": "p_wetbulb_0c_hgt",
+            "label": "wet-bulb zero height",
+            "value": 6.900000095367432,
+            "log_odds": 1.0005
+          },
+          {
+            "input": "p_ebshear",
+            "label": "effective bulk shear",
+            "value": 12.0,
+            "log_odds": -0.5972
+          },
+          {
+            "input": "p_mlcin",
+            "label": "mixed-layer CIN",
+            "value": 0.0,
+            "log_odds": 0.5279
+          },
+          {
+            "input": "p_maxllaz",
+            "label": "low-level rotation (max azimuthal shear)",
+            "value": 0.0010000000474974513,
+            "log_odds": -0.5195
+          }
+        ],
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "05a06c843c87c99e10e95bfea8f7d542b9d9e5ec14151cfe4dc1252715b3a4ba",
+        "input_sha256": "2132fccae468e779874589ae45479feb2823149af74ca10570c5cbf99ee387af",
+        "inputs": {
+          "p_ps": 0.0,
+          "p_ps_tor": 0.0,
+          "p_ps_hail": 0.0,
+          "p_ps_wind": 0.0,
+          "p_ps_severe": 0.0,
+          "p_mucape": 1006.0,
+          "p_mlcape": 554.0,
+          "p_mlcin": 0.0,
+          "p_ebshear": 12.0,
+          "p_srh01": 28.0,
+          "p_mesh": 0.0,
+          "p_vil_density": 0.0,
+          "p_flash_rate": 0.0,
+          "p_flash_density": 0.0,
+          "p_maxllaz": 0.0010000000474974513,
+          "p_p98llaz": 0.0010000000474974513,
+          "p_p98mlaz": 0.0010000000474974513,
+          "p_lja": 0.0,
+          "p_size": 60.0,
+          "p_motion_east": 1.5,
+          "p_motion_south": -5.0,
+          "p_pwat": 1.0,
+          "p_cape_m10m30": 309.0,
+          "p_meanwind_1_3kmagl": 31.0,
+          "p_wetbulb_0c_hgt": 6.900000095367432,
+          "p_avg_beam_hgt": 6.659999847412109,
+          "p_maxrc_emiss": 1.399999976158142,
+          "p_maxrc_icecf": null,
+          "e_age_min": 0.0,
+          "e_n_steps": 1.0,
+          "e_rot_sustained_min": 0.0,
+          "e_motion_speed": 5.220153331756592,
+          "e_motion_dir_deg": 16.699243545532227,
+          "e_maxllaz_delta": 0.0,
+          "e_maxllaz_max": 0.0010000000474974513,
+          "e_maxllaz_mean": 0.0010000000474974513,
+          "e_maxllaz_slope": 0.0,
+          "e_p98llaz_delta": 0.0,
+          "e_p98llaz_max": 0.0010000000474974513,
+          "e_p98llaz_mean": 0.0010000000474974513,
+          "e_p98llaz_slope": 0.0,
+          "e_ps_tor_delta": 0.0,
+          "e_ps_tor_max": 0.0,
+          "e_ps_tor_mean": 0.0,
+          "e_ps_tor_slope": 0.0,
+          "e_ps_delta": 0.0,
+          "e_ps_max": 0.0,
+          "e_ps_mean": 0.0,
+          "e_ps_slope": 0.0,
+          "e_mesh_delta": 0.0,
+          "e_mesh_max": 0.0,
+          "e_mesh_mean": 0.0,
+          "e_mesh_slope": 0.0,
+          "e_flash_rate_delta": 0.0,
+          "e_flash_rate_max": 0.0,
+          "e_flash_rate_mean": 0.0,
+          "e_flash_rate_slope": 0.0,
+          "e_size_delta": 0.0,
+          "e_size_max": 60.0,
+          "e_size_mean": 60.0,
+          "e_size_slope": 0.0,
+          "h80_hrrr_cape": 550.0,
+          "h80_hrrr_cin": -1.9052369594573975,
+          "h80_hrrr_srh01": 50.0,
+          "h80_hrrr_srh03": 80.0,
+          "h80_hrrr_shear06": 1.6988850831985474,
+          "h80_hrrr_shear01": 3.679534912109375,
+          "h80_hrrr_pwat": 26.211074829101562,
+          "h80_hrrr_t2m": 291.2326354980469,
+          "h80_hrrr_td2m": 287.6802673339844,
+          "h80_hrrr_refc": 47.0,
+          "h80_hrrr_stp": 0.0,
+          "h80_hrrr_srh05_est": 32.5,
+          "c80_tau": null,
+          "c80_grad_tau": null,
+          "c80_torsion": null,
+          "c80_alignment": null,
+          "c80_S_over_Gamma": null,
+          "c80_Da": null,
+          "c80_tau_x_maxllaz": null,
+          "c80_alignment_x_cape": null,
+          "c80_torsion_x_srh": null,
+          "c80_singularity_count": null,
+          "h9_mlcape_at": null,
+          "h9_mlcape_max27": null,
+          "h9_mlcape_mean27": null,
+          "h9_mlcape_max63": null,
+          "h9_mucape_at": null,
+          "h9_mucape_max27": null,
+          "h9_mucape_mean27": null,
+          "h9_mucape_max63": null,
+          "h9_mlcin_at": null,
+          "h9_mlcin_max27": null,
+          "h9_mlcin_mean27": null,
+          "h9_mlcin_max63": null,
+          "h9_srh_01_at": null,
+          "h9_srh_01_max27": null,
+          "h9_srh_01_mean27": null,
+          "h9_srh_01_max63": null,
+          "h9_srh_03_at": null,
+          "h9_srh_03_max27": null,
+          "h9_srh_03_mean27": null,
+          "h9_srh_03_max63": null,
+          "h9_refc_at": null,
+          "h9_refc_max27": null,
+          "h9_refc_mean27": null,
+          "h9_refc_max63": null,
+          "h9_pwat_at": null,
+          "h9_pwat_max27": null,
+          "h9_pwat_mean27": null,
+          "h9_pwat_max63": null,
+          "h9_td_dep_at": null,
+          "h9_td_dep_max27": null,
+          "h9_td_dep_mean27": null,
+          "h9_td_dep_max63": null,
+          "h9_shear_06_at": null,
+          "h9_shear_06_max27": null,
+          "h9_shear_06_mean27": null,
+          "h9_shear_06_max63": null,
+          "h9_shear_01_at": null,
+          "h9_shear_01_max27": null,
+          "h9_shear_01_mean27": null,
+          "h9_shear_01_max63": null,
+          "h9_storm_speed_at": null,
+          "h9_storm_speed_max27": null,
+          "h9_storm_speed_mean27": null,
+          "h9_storm_speed_max63": null,
+          "h9_stp_at": null,
+          "h9_stp_max27": null,
+          "h9_stp_mean27": null,
+          "h9_stp_max63": null,
+          "h9_shear01_streamwise": null,
+          "h9_shear06_storm_angle": null,
+          "c9_pde_9km_tau": null,
+          "c9_pde_9km_grad": null,
+          "c9_pde_9km_align": null,
+          "c9_pde_9km_torsion": null,
+          "c9_pde_27km_tau": null,
+          "c9_pde_27km_grad": null,
+          "c9_pde_27km_align": null,
+          "c9_pde_27km_torsion": null,
+          "c9_pde_81km_tau": null,
+          "c9_pde_81km_grad": null,
+          "c9_pde_81km_align": null,
+          "c9_pde_81km_torsion": null,
+          "c9_gauss_9km_tau": null,
+          "c9_gauss_9km_grad": null,
+          "c9_gauss_9km_align": null,
+          "c9_gauss_9km_torsion": null,
+          "c9_gauss_27km_tau": null,
+          "c9_gauss_27km_grad": null,
+          "c9_gauss_27km_align": null,
+          "c9_gauss_27km_torsion": null,
+          "c9_gauss_81km_tau": null,
+          "c9_gauss_81km_grad": null,
+          "c9_gauss_81km_align": null,
+          "c9_gauss_81km_torsion": null,
+          "c9_S_over_Gamma": null,
+          "c9_tau27_max27": null,
+          "w_tor_warning_active": 0.0,
+          "w_minutes_since_issue": null
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.7,
+              31.86
+            ],
+            [
+              -117.64,
+              31.86
+            ],
+            [
+              -117.63,
+              31.85
+            ],
+            [
+              -117.63,
+              31.84
+            ],
+            [
+              -117.66,
+              31.84
+            ],
+            [
+              -117.67,
+              31.83
+            ],
+            [
+              -117.67,
+              31.8
+            ],
+            [
+              -117.66,
+              31.79
+            ],
+            [
+              -117.67,
+              31.78
+            ],
+            [
+              -117.75,
+              31.79
+            ],
+            [
+              -117.75,
+              31.8
+            ],
+            [
+              -117.72,
+              31.8
+            ],
+            [
+              -117.7,
+              31.82
+            ],
+            [
+              -117.7,
+              31.86
+            ]
+          ]
+        ]
+      },
+      "raw_probability": 0.00010038266438326921,
+      "uncertainty_class": "tight",
+      "abstained": false,
+      "abstain_reason": null,
+      "gateway_mode": "NORMAL",
+      "calibrated": true,
+      "receipt": {
+        "spec": "hazardpulse/forecast/v1",
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "3d71324114a0d9a8645463d9f885c87d9db3447155f69e0e9645e255926c5f26",
+        "input_sha256": "2132fccae468e779874589ae45479feb2823149af74ca10570c5cbf99ee387af",
+        "issued_at": "2026-12-02T13:39:59Z",
+        "raw_probability": 0.00010038266438326921,
+        "probability": 0.0004,
+        "confidence_lo": 0.0002,
+        "confidence_hi": 0.0004,
+        "uncertainty_class": "tight",
+        "ood_score": null,
+        "ood_flag": false,
+        "abstained": false,
+        "abstain_reason": null,
+        "gateway_mode": "NORMAL",
+        "coverage_target": 0.9,
+        "receipt_sha256": "7da9e852c8b7353d407e2b0f5340097b0c0dc786d79655096de479a754ec3a9d",
+        "signature": {
+          "alg": "ed25519",
+          "sig": "042274289398c03d3ad4d13f883d8fd64c81aac6e23ea47cc3a1b070769d797d7077ce40acb919f4e09162fe0b684ee13b7fc18383cd0e78c3fe99de3bfc980f"
+        },
+        "binds": {
+          "model_sha256": "sha256 of the canonical JSON {model_sha256, calibrator_sha256}",
+          "input_sha256": "sha256 of the canonical JSON {input: value} over the payload's feature_names (v3_serving.input_digest of v3.inputs)"
+        }
+      },
+      "receipt_sha256": "7da9e852c8b7353d407e2b0f5340097b0c0dc786d79655096de479a754ec3a9d",
+      "calibrator_sha256": "9ed1d9659fa35e0d94ddc9dac091ca90c9000d11c57ccf003249f079d56e039c",
+      "t2b_shadow": {
+        "probability_60min": 8.824734692904319e-05,
+        "p60_w": {
+          "margin": -2.798971970727179,
+          "served": 0.00010038266438326921,
+          "recal": 8.824734692904319e-05
+        },
+        "p60": {
+          "margin": -2.8966067649014855,
+          "served": 8.755128009553101e-05,
+          "recal": 7.740018850375796e-05
+        },
+        "p30": {
+          "margin": -3.8514234945577694,
+          "served": 1.913675799927899e-05,
+          "recal": 2.606972439309761e-05
+        },
+        "p90": {
+          "margin": -3.6093347505339404,
+          "served": 5.151231791617602e-05,
+          "recal": 3.6991765706376064e-05
+        }
+      }
+    },
+    {
+      "storm_id": "91247",
+      "lat": 31.67,
+      "lon": -117.5115,
+      "motion_east": 1.5,
+      "motion_south": -5.0,
+      "valid_time": "20261202_133632 UTC",
+      "tornado_probability": 0.0003,
+      "risk_band": "minimal",
+      "ps_tor": 0.0,
+      "ps": 0.0,
+      "mucape": 1083.0,
+      "ebshear": 12.0,
+      "srh01": 30.0,
+      "maxllaz": 0.001,
+      "mesh": 0.06,
+      "flash_rate": 0.0,
+      "top_features": [
+        {
+          "name": "NOAA ProbTor",
+          "value": 0.0,
+          "log_odds": -1.1211
+        },
+        {
+          "name": "effective bulk shear",
+          "value": 12.0,
+          "log_odds": -0.6801
+        },
+        {
+          "name": "wet-bulb zero height",
+          "value": 7.3,
+          "log_odds": 0.64
+        },
+        {
+          "name": "low-level rotation (max azimuthal shear)",
+          "value": 0.001,
+          "log_odds": -0.5348
+        },
+        {
+          "name": "mixed-layer CIN",
+          "value": 0.0,
+          "log_odds": 0.5086
+        }
+      ],
+      "model_scores": {
+        "v3_p60": 7.064474872592751e-05,
+        "calibrated": true,
+        "model": "v3_w"
+      },
+      "coherence_score": 0.0,
+      "coherence_diagnostics": {
+        "tau": 2.025404691696167,
+        "grad_tau": 0.3215274214744568,
+        "torsion": 0.04636475071310997,
+        "alignment": 0.7366621494293213,
+        "S_field": 0.48109111189842224,
+        "Gamma_field": 0.20689108967781067,
+        "S_over_Gamma": 2.3253350257873535,
+        "Da": 12.018044471740723,
+        "E_coh": 0.7077748775482178,
+        "singularity_count": 3.0,
+        "singularity_conditions_met": 3,
+        "singularity_detail": {
+          "s_over_gamma": true,
+          "high_gradient": false,
+          "high_torsion": false,
+          "positive_alignment": true,
+          "high_damkohler": true
+        }
+      },
+      "scoring_tier": "tier1_v3",
+      "coherence_source": "hrrr",
+      "model_version": "tornado_v3-05a06c843c87",
+      "track_length": 1,
+      "confidence_lo": 0.0002,
+      "confidence_hi": 0.0003,
+      "v3": {
+        "event": "a tornado report within 10 km of this storm's tracked radar polygon",
+        "probability_60min": 7.064474872592751e-05,
+        "probability_30min": 1.3376907524355263e-05,
+        "probability_90min": 7.064474872592751e-05,
+        "probability_ef2plus_60min": 9.450756020525335e-07,
+        "probability_band_60min": [
+          8.508e-05,
+          8.782e-05
+        ],
+        "probability_band_60min_kind": "Venn-Abers pair (not a coverage interval)",
+        "model": "v3_w",
+        "nws_warning": {
+          "active": false,
+          "minutes_since_issue": null
+        },
+        "nws_feed_error": null,
+        "hrrr_analysis": null,
+        "coherence_clipped": [
+          "p90"
+        ],
+        "drivers": [
+          {
+            "input": "p_ps_tor",
+            "label": "NOAA ProbTor",
+            "value": 0.0,
+            "log_odds": -1.1211
+          },
+          {
+            "input": "p_ebshear",
+            "label": "effective bulk shear",
+            "value": 12.0,
+            "log_odds": -0.6801
+          },
+          {
+            "input": "p_wetbulb_0c_hgt",
+            "label": "wet-bulb zero height",
+            "value": 7.300000190734863,
+            "log_odds": 0.64
+          },
+          {
+            "input": "p_maxllaz",
+            "label": "low-level rotation (max azimuthal shear)",
+            "value": 0.0010000000474974513,
+            "log_odds": -0.5348
+          },
+          {
+            "input": "p_mlcin",
+            "label": "mixed-layer CIN",
+            "value": 0.0,
+            "log_odds": 0.5086
+          }
+        ],
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "05a06c843c87c99e10e95bfea8f7d542b9d9e5ec14151cfe4dc1252715b3a4ba",
+        "input_sha256": "cbc5ca08c4c9d1b2db1a9d0058bdde18711dafb21d2e0b10cb5b207e742dc3b7",
+        "inputs": {
+          "p_ps": 0.0,
+          "p_ps_tor": 0.0,
+          "p_ps_hail": 0.0,
+          "p_ps_wind": 0.0,
+          "p_ps_severe": 0.0,
+          "p_mucape": 1083.0,
+          "p_mlcape": 609.0,
+          "p_mlcin": 0.0,
+          "p_ebshear": 12.0,
+          "p_srh01": 30.0,
+          "p_mesh": 0.05999999865889549,
+          "p_vil_density": 0.0,
+          "p_flash_rate": 0.0,
+          "p_flash_density": 0.0,
+          "p_maxllaz": 0.0010000000474974513,
+          "p_p98llaz": 0.0010000000474974513,
+          "p_p98mlaz": 0.0010000000474974513,
+          "p_lja": 0.0,
+          "p_size": 130.0,
+          "p_motion_east": 1.5,
+          "p_motion_south": -5.0,
+          "p_pwat": 1.100000023841858,
+          "p_cape_m10m30": 336.0,
+          "p_meanwind_1_3kmagl": 31.0,
+          "p_wetbulb_0c_hgt": 7.300000190734863,
+          "p_avg_beam_hgt": 7.150000095367432,
+          "p_maxrc_emiss": 0.20000000298023224,
+          "p_maxrc_icecf": null,
+          "e_age_min": 0.0,
+          "e_n_steps": 1.0,
+          "e_rot_sustained_min": 0.0,
+          "e_motion_speed": 5.220153331756592,
+          "e_motion_dir_deg": 16.699243545532227,
+          "e_maxllaz_delta": 0.0,
+          "e_maxllaz_max": 0.0010000000474974513,
+          "e_maxllaz_mean": 0.0010000000474974513,
+          "e_maxllaz_slope": 0.0,
+          "e_p98llaz_delta": 0.0,
+          "e_p98llaz_max": 0.0010000000474974513,
+          "e_p98llaz_mean": 0.0010000000474974513,
+          "e_p98llaz_slope": 0.0,
+          "e_ps_tor_delta": 0.0,
+          "e_ps_tor_max": 0.0,
+          "e_ps_tor_mean": 0.0,
+          "e_ps_tor_slope": 0.0,
+          "e_ps_delta": 0.0,
+          "e_ps_max": 0.0,
+          "e_ps_mean": 0.0,
+          "e_ps_slope": 0.0,
+          "e_mesh_delta": 0.0,
+          "e_mesh_max": 0.05999999865889549,
+          "e_mesh_mean": 0.05999999865889549,
+          "e_mesh_slope": 0.0,
+          "e_flash_rate_delta": 0.0,
+          "e_flash_rate_max": 0.0,
+          "e_flash_rate_mean": 0.0,
+          "e_flash_rate_slope": 0.0,
+          "e_size_delta": 0.0,
+          "e_size_max": 130.0,
+          "e_size_mean": 130.0,
+          "e_size_slope": 0.0,
+          "h80_hrrr_cape": 550.0,
+          "h80_hrrr_cin": -1.9052369594573975,
+          "h80_hrrr_srh01": 50.0,
+          "h80_hrrr_srh03": 80.0,
+          "h80_hrrr_shear06": 1.6988850831985474,
+          "h80_hrrr_shear01": 3.679534912109375,
+          "h80_hrrr_pwat": 26.211074829101562,
+          "h80_hrrr_t2m": 291.2326354980469,
+          "h80_hrrr_td2m": 287.6802673339844,
+          "h80_hrrr_refc": 47.0,
+          "h80_hrrr_stp": 0.0,
+          "h80_hrrr_srh05_est": 32.5,
+          "c80_tau": null,
+          "c80_grad_tau": null,
+          "c80_torsion": null,
+          "c80_alignment": null,
+          "c80_S_over_Gamma": null,
+          "c80_Da": null,
+          "c80_tau_x_maxllaz": null,
+          "c80_alignment_x_cape": null,
+          "c80_torsion_x_srh": null,
+          "c80_singularity_count": null,
+          "h9_mlcape_at": null,
+          "h9_mlcape_max27": null,
+          "h9_mlcape_mean27": null,
+          "h9_mlcape_max63": null,
+          "h9_mucape_at": null,
+          "h9_mucape_max27": null,
+          "h9_mucape_mean27": null,
+          "h9_mucape_max63": null,
+          "h9_mlcin_at": null,
+          "h9_mlcin_max27": null,
+          "h9_mlcin_mean27": null,
+          "h9_mlcin_max63": null,
+          "h9_srh_01_at": null,
+          "h9_srh_01_max27": null,
+          "h9_srh_01_mean27": null,
+          "h9_srh_01_max63": null,
+          "h9_srh_03_at": null,
+          "h9_srh_03_max27": null,
+          "h9_srh_03_mean27": null,
+          "h9_srh_03_max63": null,
+          "h9_refc_at": null,
+          "h9_refc_max27": null,
+          "h9_refc_mean27": null,
+          "h9_refc_max63": null,
+          "h9_pwat_at": null,
+          "h9_pwat_max27": null,
+          "h9_pwat_mean27": null,
+          "h9_pwat_max63": null,
+          "h9_td_dep_at": null,
+          "h9_td_dep_max27": null,
+          "h9_td_dep_mean27": null,
+          "h9_td_dep_max63": null,
+          "h9_shear_06_at": null,
+          "h9_shear_06_max27": null,
+          "h9_shear_06_mean27": null,
+          "h9_shear_06_max63": null,
+          "h9_shear_01_at": null,
+          "h9_shear_01_max27": null,
+          "h9_shear_01_mean27": null,
+          "h9_shear_01_max63": null,
+          "h9_storm_speed_at": null,
+          "h9_storm_speed_max27": null,
+          "h9_storm_speed_mean27": null,
+          "h9_storm_speed_max63": null,
+          "h9_stp_at": null,
+          "h9_stp_max27": null,
+          "h9_stp_mean27": null,
+          "h9_stp_max63": null,
+          "h9_shear01_streamwise": null,
+          "h9_shear06_storm_angle": null,
+          "c9_pde_9km_tau": null,
+          "c9_pde_9km_grad": null,
+          "c9_pde_9km_align": null,
+          "c9_pde_9km_torsion": null,
+          "c9_pde_27km_tau": null,
+          "c9_pde_27km_grad": null,
+          "c9_pde_27km_align": null,
+          "c9_pde_27km_torsion": null,
+          "c9_pde_81km_tau": null,
+          "c9_pde_81km_grad": null,
+          "c9_pde_81km_align": null,
+          "c9_pde_81km_torsion": null,
+          "c9_gauss_9km_tau": null,
+          "c9_gauss_9km_grad": null,
+          "c9_gauss_9km_align": null,
+          "c9_gauss_9km_torsion": null,
+          "c9_gauss_27km_tau": null,
+          "c9_gauss_27km_grad": null,
+          "c9_gauss_27km_align": null,
+          "c9_gauss_27km_torsion": null,
+          "c9_gauss_81km_tau": null,
+          "c9_gauss_81km_grad": null,
+          "c9_gauss_81km_align": null,
+          "c9_gauss_81km_torsion": null,
+          "c9_S_over_Gamma": null,
+          "c9_tau27_max27": null,
+          "w_tor_warning_active": 0.0,
+          "w_minutes_since_issue": null
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.52,
+              31.73
+            ],
+            [
+              -117.47,
+              31.7
+            ],
+            [
+              -117.45,
+              31.7
+            ],
+            [
+              -117.45,
+              31.67
+            ],
+            [
+              -117.43,
+              31.63
+            ],
+            [
+              -117.45,
+              31.62
+            ],
+            [
+              -117.53,
+              31.62
+            ],
+            [
+              -117.55,
+              31.64
+            ],
+            [
+              -117.57,
+              31.64
+            ],
+            [
+              -117.56,
+              31.65
+            ],
+            [
+              -117.58,
+              31.69
+            ],
+            [
+              -117.57,
+              31.69
+            ],
+            [
+              -117.52,
+              31.73
+            ]
+          ]
+        ]
+      },
+      "raw_probability": 7.064474872592751e-05,
+      "uncertainty_class": "tight",
+      "abstained": false,
+      "abstain_reason": null,
+      "gateway_mode": "NORMAL",
+      "calibrated": true,
+      "receipt": {
+        "spec": "hazardpulse/forecast/v1",
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "3d71324114a0d9a8645463d9f885c87d9db3447155f69e0e9645e255926c5f26",
+        "input_sha256": "cbc5ca08c4c9d1b2db1a9d0058bdde18711dafb21d2e0b10cb5b207e742dc3b7",
+        "issued_at": "2026-12-02T13:39:59Z",
+        "raw_probability": 7.064474872592751e-05,
+        "probability": 0.0003,
+        "confidence_lo": 0.0002,
+        "confidence_hi": 0.0003,
+        "uncertainty_class": "tight",
+        "ood_score": null,
+        "ood_flag": false,
+        "abstained": false,
+        "abstain_reason": null,
+        "gateway_mode": "NORMAL",
+        "coverage_target": 0.9,
+        "receipt_sha256": "7a01ad47049f38283f0f36af55de341b04d99ec0c0b547f2ff8cacf6db72c133",
+        "signature": {
+          "alg": "ed25519",
+          "sig": "587772b6d9ebfcbfe0446a5ca674a5737acc861eef6b9d99f787e9ceba092e737038d10692b93e7c7ac718fd38d564f73b64dc72f642a525e61bc8e0a4587a08"
+        },
+        "binds": {
+          "model_sha256": "sha256 of the canonical JSON {model_sha256, calibrator_sha256}",
+          "input_sha256": "sha256 of the canonical JSON {input: value} over the payload's feature_names (v3_serving.input_digest of v3.inputs)"
+        }
+      },
+      "receipt_sha256": "7a01ad47049f38283f0f36af55de341b04d99ec0c0b547f2ff8cacf6db72c133",
+      "calibrator_sha256": "9ed1d9659fa35e0d94ddc9dac091ca90c9000d11c57ccf003249f079d56e039c",
+      "t2b_shadow": {
+        "probability_60min": 6.0769591407365016e-05,
+        "p60_w": {
+          "margin": -3.148256899100195,
+          "served": 7.064474872592751e-05,
+          "recal": 6.0769591407365016e-05
+        },
+        "p60": {
+          "margin": -2.8601163068867534,
+          "served": 9.086104594275154e-05,
+          "recal": 8.062464826513064e-05
+        },
+        "p30": {
+          "margin": -4.198144157431793,
+          "served": 1.3376907524355263e-05,
+          "recal": 1.8085807524908514e-05
+        },
+        "p90": {
+          "margin": -3.299956910922645,
+          "served": 7.045817879957356e-05,
+          "recal": 5.2156964028801015e-05
+        }
+      }
+    },
+    {
+      "storm_id": "91261",
+      "lat": 33.548,
+      "lon": -114.565,
+      "motion_east": 1.5,
+      "motion_south": -5.0,
+      "valid_time": "20261202_133632 UTC",
+      "tornado_probability": 0.0003,
+      "risk_band": "minimal",
+      "ps_tor": 0.0,
+      "ps": 0.0,
+      "mucape": 201.0,
+      "ebshear": 27.0,
+      "srh01": 92.0,
+      "maxllaz": 0.002,
+      "mesh": 0.04,
+      "flash_rate": 0.0,
+      "top_features": [
+        {
+          "name": "mixed-layer CAPE",
+          "value": 151.0,
+          "log_odds": -1.1817
+        },
+        {
+          "name": "NOAA ProbTor",
+          "value": 0.0,
+          "log_odds": -1.1049
+        },
+        {
+          "name": "VIL density",
+          "value": 0.0,
+          "log_odds": -0.4797
+        },
+        {
+          "name": "NOAA ProbWind",
+          "value": 0.0,
+          "log_odds": -0.4546
+        },
+        {
+          "name": "mixed-layer CIN",
+          "value": 0.0,
+          "log_odds": 0.3788
+        }
+      ],
+      "model_scores": {
+        "v3_p60": 3.7485057371355474e-05,
+        "calibrated": true,
+        "model": "v3_w"
+      },
+      "coherence_score": 0.0,
+      "coherence_diagnostics": {
+        "tau": 2.750049114227295,
+        "grad_tau": 0.14127136766910553,
+        "torsion": -0.01674686372280121,
+        "alignment": 12.426740646362305,
+        "S_field": 0.6412220001220703,
+        "Gamma_field": 0.2151709794998169,
+        "S_over_Gamma": 2.980057954788208,
+        "Da": 12.062776565551758,
+        "E_coh": 0.4891882836818695,
+        "singularity_count": 3.0,
+        "singularity_conditions_met": 3,
+        "singularity_detail": {
+          "s_over_gamma": true,
+          "high_gradient": false,
+          "high_torsion": false,
+          "positive_alignment": true,
+          "high_damkohler": true
+        }
+      },
+      "scoring_tier": "tier1_v3",
+      "coherence_source": "hrrr",
+      "model_version": "tornado_v3-05a06c843c87",
+      "track_length": 1,
+      "confidence_lo": 0.0002,
+      "confidence_hi": 0.0003,
+      "v3": {
+        "event": "a tornado report within 10 km of this storm's tracked radar polygon",
+        "probability_60min": 3.7485057371355474e-05,
+        "probability_30min": 1.2208320631664432e-05,
+        "probability_90min": 5.6201636900568146e-05,
+        "probability_ef2plus_60min": 1.582001512450902e-07,
+        "probability_band_60min": [
+          3.458e-05,
+          3.623e-05
+        ],
+        "probability_band_60min_kind": "Venn-Abers pair (not a coverage interval)",
+        "model": "v3_w",
+        "nws_warning": {
+          "active": false,
+          "minutes_since_issue": null
+        },
+        "nws_feed_error": null,
+        "hrrr_analysis": null,
+        "coherence_clipped": [],
+        "drivers": [
+          {
+            "input": "p_mlcape",
+            "label": "mixed-layer CAPE",
+            "value": 151.0,
+            "log_odds": -1.1817
+          },
+          {
+            "input": "p_ps_tor",
+            "label": "NOAA ProbTor",
+            "value": 0.0,
+            "log_odds": -1.1049
+          },
+          {
+            "input": "p_vil_density",
+            "label": "VIL density",
+            "value": 0.0,
+            "log_odds": -0.4797
+          },
+          {
+            "input": "p_ps_wind",
+            "label": "NOAA ProbWind",
+            "value": 0.0,
+            "log_odds": -0.4546
+          },
+          {
+            "input": "p_mlcin",
+            "label": "mixed-layer CIN",
+            "value": 0.0,
+            "log_odds": 0.3788
+          }
+        ],
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "05a06c843c87c99e10e95bfea8f7d542b9d9e5ec14151cfe4dc1252715b3a4ba",
+        "input_sha256": "47ec088122c6c971565d94db5695ce93963ecc5ff05b65efde9bedaa33067fba",
+        "inputs": {
+          "p_ps": 0.0,
+          "p_ps_tor": 0.0,
+          "p_ps_hail": 0.0,
+          "p_ps_wind": 0.0,
+          "p_ps_severe": 0.0,
+          "p_mucape": 201.0,
+          "p_mlcape": 151.0,
+          "p_mlcin": 0.0,
+          "p_ebshear": 27.0,
+          "p_srh01": 92.0,
+          "p_mesh": 0.03999999910593033,
+          "p_vil_density": 0.0,
+          "p_flash_rate": 0.0,
+          "p_flash_density": 0.0,
+          "p_maxllaz": 0.0020000000949949026,
+          "p_p98llaz": 0.0020000000949949026,
+          "p_p98mlaz": 0.0020000000949949026,
+          "p_lja": 0.0,
+          "p_size": 42.0,
+          "p_motion_east": 1.5,
+          "p_motion_south": -5.0,
+          "p_pwat": 1.100000023841858,
+          "p_cape_m10m30": 41.0,
+          "p_meanwind_1_3kmagl": 16.0,
+          "p_wetbulb_0c_hgt": 7.300000190734863,
+          "p_avg_beam_hgt": 4.920000076293945,
+          "p_maxrc_emiss": 0.0,
+          "p_maxrc_icecf": null,
+          "e_age_min": 0.0,
+          "e_n_steps": 1.0,
+          "e_rot_sustained_min": 0.0,
+          "e_motion_speed": 5.220153331756592,
+          "e_motion_dir_deg": 16.699243545532227,
+          "e_maxllaz_delta": 0.0,
+          "e_maxllaz_max": 0.0020000000949949026,
+          "e_maxllaz_mean": 0.0020000000949949026,
+          "e_maxllaz_slope": 0.0,
+          "e_p98llaz_delta": 0.0,
+          "e_p98llaz_max": 0.0020000000949949026,
+          "e_p98llaz_mean": 0.0020000000949949026,
+          "e_p98llaz_slope": 0.0,
+          "e_ps_tor_delta": 0.0,
+          "e_ps_tor_max": 0.0,
+          "e_ps_tor_mean": 0.0,
+          "e_ps_tor_slope": 0.0,
+          "e_ps_delta": 0.0,
+          "e_ps_max": 0.0,
+          "e_ps_mean": 0.0,
+          "e_ps_slope": 0.0,
+          "e_mesh_delta": 0.0,
+          "e_mesh_max": 0.03999999910593033,
+          "e_mesh_mean": 0.03999999910593033,
+          "e_mesh_slope": 0.0,
+          "e_flash_rate_delta": 0.0,
+          "e_flash_rate_max": 0.0,
+          "e_flash_rate_mean": 0.0,
+          "e_flash_rate_slope": 0.0,
+          "e_size_delta": 0.0,
+          "e_size_max": 42.0,
+          "e_size_mean": 42.0,
+          "e_size_slope": 0.0,
+          "h80_hrrr_cape": 30.0,
+          "h80_hrrr_cin": -7.978288650512695,
+          "h80_hrrr_srh01": 240.0,
+          "h80_hrrr_srh03": 269.0,
+          "h80_hrrr_shear06": 19.508216857910156,
+          "h80_hrrr_shear01": 12.77524185180664,
+          "h80_hrrr_pwat": 20.313432693481445,
+          "h80_hrrr_t2m": 285.03326416015625,
+          "h80_hrrr_td2m": 283.1372985839844,
+          "h80_hrrr_refc": 44.0625,
+          "h80_hrrr_stp": 0.031213147565722466,
+          "h80_hrrr_srh05_est": 156.0,
+          "c80_tau": null,
+          "c80_grad_tau": null,
+          "c80_torsion": null,
+          "c80_alignment": null,
+          "c80_S_over_Gamma": null,
+          "c80_Da": null,
+          "c80_tau_x_maxllaz": null,
+          "c80_alignment_x_cape": null,
+          "c80_torsion_x_srh": null,
+          "c80_singularity_count": null,
+          "h9_mlcape_at": null,
+          "h9_mlcape_max27": null,
+          "h9_mlcape_mean27": null,
+          "h9_mlcape_max63": null,
+          "h9_mucape_at": null,
+          "h9_mucape_max27": null,
+          "h9_mucape_mean27": null,
+          "h9_mucape_max63": null,
+          "h9_mlcin_at": null,
+          "h9_mlcin_max27": null,
+          "h9_mlcin_mean27": null,
+          "h9_mlcin_max63": null,
+          "h9_srh_01_at": null,
+          "h9_srh_01_max27": null,
+          "h9_srh_01_mean27": null,
+          "h9_srh_01_max63": null,
+          "h9_srh_03_at": null,
+          "h9_srh_03_max27": null,
+          "h9_srh_03_mean27": null,
+          "h9_srh_03_max63": null,
+          "h9_refc_at": null,
+          "h9_refc_max27": null,
+          "h9_refc_mean27": null,
+          "h9_refc_max63": null,
+          "h9_pwat_at": null,
+          "h9_pwat_max27": null,
+          "h9_pwat_mean27": null,
+          "h9_pwat_max63": null,
+          "h9_td_dep_at": null,
+          "h9_td_dep_max27": null,
+          "h9_td_dep_mean27": null,
+          "h9_td_dep_max63": null,
+          "h9_shear_06_at": null,
+          "h9_shear_06_max27": null,
+          "h9_shear_06_mean27": null,
+          "h9_shear_06_max63": null,
+          "h9_shear_01_at": null,
+          "h9_shear_01_max27": null,
+          "h9_shear_01_mean27": null,
+          "h9_shear_01_max63": null,
+          "h9_storm_speed_at": null,
+          "h9_storm_speed_max27": null,
+          "h9_storm_speed_mean27": null,
+          "h9_storm_speed_max63": null,
+          "h9_stp_at": null,
+          "h9_stp_max27": null,
+          "h9_stp_mean27": null,
+          "h9_stp_max63": null,
+          "h9_shear01_streamwise": null,
+          "h9_shear06_storm_angle": null,
+          "c9_pde_9km_tau": null,
+          "c9_pde_9km_grad": null,
+          "c9_pde_9km_align": null,
+          "c9_pde_9km_torsion": null,
+          "c9_pde_27km_tau": null,
+          "c9_pde_27km_grad": null,
+          "c9_pde_27km_align": null,
+          "c9_pde_27km_torsion": null,
+          "c9_pde_81km_tau": null,
+          "c9_pde_81km_grad": null,
+          "c9_pde_81km_align": null,
+          "c9_pde_81km_torsion": null,
+          "c9_gauss_9km_tau": null,
+          "c9_gauss_9km_grad": null,
+          "c9_gauss_9km_align": null,
+          "c9_gauss_9km_torsion": null,
+          "c9_gauss_27km_tau": null,
+          "c9_gauss_27km_grad": null,
+          "c9_gauss_27km_align": null,
+          "c9_gauss_27km_torsion": null,
+          "c9_gauss_81km_tau": null,
+          "c9_gauss_81km_grad": null,
+          "c9_gauss_81km_align": null,
+          "c9_gauss_81km_torsion": null,
+          "c9_S_over_Gamma": null,
+          "c9_tau27_max27": null,
+          "w_tor_warning_active": 0.0,
+          "w_minutes_since_issue": null
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -114.56,
+              33.57
+            ],
+            [
+              -114.54,
+              33.57
+            ],
+            [
+              -114.53,
+              33.56
+            ],
+            [
+              -114.54,
+              33.53
+            ],
+            [
+              -114.56,
+              33.51
+            ],
+            [
+              -114.6,
+              33.51
+            ],
+            [
+              -114.6,
+              33.54
+            ],
+            [
+              -114.59,
+              33.56
+            ],
+            [
+              -114.57,
+              33.56
+            ],
+            [
+              -114.56,
+              33.57
+            ]
+          ]
+        ]
+      },
+      "raw_probability": 3.7485057371355474e-05,
+      "uncertainty_class": "tight",
+      "abstained": false,
+      "abstain_reason": null,
+      "gateway_mode": "NORMAL",
+      "calibrated": true,
+      "receipt": {
+        "spec": "hazardpulse/forecast/v1",
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "3d71324114a0d9a8645463d9f885c87d9db3447155f69e0e9645e255926c5f26",
+        "input_sha256": "47ec088122c6c971565d94db5695ce93963ecc5ff05b65efde9bedaa33067fba",
+        "issued_at": "2026-12-02T13:39:59Z",
+        "raw_probability": 3.7485057371355474e-05,
+        "probability": 0.0003,
+        "confidence_lo": 0.0002,
+        "confidence_hi": 0.0003,
+        "uncertainty_class": "tight",
+        "ood_score": null,
+        "ood_flag": false,
+        "abstained": false,
+        "abstain_reason": null,
+        "gateway_mode": "NORMAL",
+        "coverage_target": 0.9,
+        "receipt_sha256": "90fc381c5d2a3f0140a53126e0da371521f0748479ea8253547e67ae497a1a51",
+        "signature": {
+          "alg": "ed25519",
+          "sig": "39265011b9aa49bfe0679b6fe745e5ca3843bd54a0f7cf07c45e0fff3fcf15997df3d171bff9ab6f48c7a3131f0bd5b3cabbf5c403c8c783f7d54811bf8ac509"
+        },
+        "binds": {
+          "model_sha256": "sha256 of the canonical JSON {model_sha256, calibrator_sha256}",
+          "input_sha256": "sha256 of the canonical JSON {input: value} over the payload's feature_names (v3_serving.input_digest of v3.inputs)"
+        }
+      },
+      "receipt_sha256": "90fc381c5d2a3f0140a53126e0da371521f0748479ea8253547e67ae497a1a51",
+      "calibrator_sha256": "9ed1d9659fa35e0d94ddc9dac091ca90c9000d11c57ccf003249f079d56e039c",
+      "t2b_shadow": {
+        "probability_60min": 3.100586738675019e-05,
+        "p60_w": {
+          "margin": -3.7782766989658474,
+          "served": 3.7485057371355474e-05,
+          "recal": 3.100586738675019e-05
+        },
+        "p60": {
+          "margin": -3.623606787204563,
+          "served": 4.180129105421275e-05,
+          "recal": 3.432267413244156e-05
+        },
+        "p30": {
+          "margin": -4.286655900344314,
+          "served": 1.2208320631664432e-05,
+          "recal": 1.647400603702132e-05
+        },
+        "p90": {
+          "margin": -3.5232731895564466,
+          "served": 5.6201636900568146e-05,
+          "recal": 4.070157271803386e-05
+        }
+      }
+    },
+    {
+      "storm_id": "91237",
+      "lat": 24.1108,
+      "lon": -83.6985,
+      "motion_east": 1.5,
+      "motion_south": -5.0,
+      "valid_time": "20261202_133632 UTC",
+      "tornado_probability": 0.0003,
+      "risk_band": "minimal",
+      "ps_tor": 0.0,
+      "ps": 0.0,
+      "mucape": 2424.0,
+      "ebshear": 24.0,
+      "srh01": 25.0,
+      "maxllaz": 0.001,
+      "mesh": 0.07,
+      "flash_rate": 1.0,
+      "top_features": [
+        {
+          "name": "NOAA ProbTor",
+          "value": 0.0,
+          "log_odds": -1.1173
+        },
+        {
+          "name": "low-level rotation (max azimuthal shear)",
+          "value": 0.001,
+          "log_odds": -0.6215
+        },
+        {
+          "name": "NOAA ProbWind",
+          "value": 0.0,
+          "log_odds": -0.4521
+        },
+        {
+          "name": "low-level rotation (98th pct)",
+          "value": 0.001,
+          "log_odds": -0.4071
+        },
+        {
+          "name": "wet-bulb zero height",
+          "value": 13.4,
+          "log_odds": -0.3752
+        }
+      ],
+      "model_scores": {
+        "v3_p60": 2.5206654096934293e-05,
+        "calibrated": true,
+        "model": "v3_w"
+      },
+      "coherence_score": 0.0,
+      "coherence_diagnostics": {
+        "tau": 0.0,
+        "grad_tau": 0.5071104168891907,
+        "torsion": 0.002281848108395934,
+        "alignment": 4.300381660461426,
+        "S_field": 0.9681922197341919,
+        "Gamma_field": 0.19439341127872467,
+        "S_over_Gamma": 4.980581283569336,
+        "Da": 11.810035705566406,
+        "E_coh": 0.8650632500648499,
+        "singularity_count": 4.0,
+        "singularity_conditions_met": 4,
+        "singularity_detail": {
+          "s_over_gamma": true,
+          "high_gradient": true,
+          "high_torsion": false,
+          "positive_alignment": true,
+          "high_damkohler": true
+        }
+      },
+      "scoring_tier": "tier1_v3",
+      "coherence_source": "hrrr",
+      "model_version": "tornado_v3-05a06c843c87",
+      "track_length": 2,
+      "confidence_lo": 0.0,
+      "confidence_hi": 0.0003,
+      "v3": {
+        "event": "a tornado report within 10 km of this storm's tracked radar polygon",
+        "probability_60min": 2.5206654096934293e-05,
+        "probability_30min": 5.5468531413472525e-06,
+        "probability_90min": 3.108220125513487e-05,
+        "probability_ef2plus_60min": 3.250096786518553e-07,
+        "probability_band_60min": [
+          3.458e-05,
+          3.623e-05
+        ],
+        "probability_band_60min_kind": "Venn-Abers pair (not a coverage interval)",
+        "model": "v3_w",
+        "nws_warning": {
+          "active": false,
+          "minutes_since_issue": null
+        },
+        "nws_feed_error": null,
+        "hrrr_analysis": null,
+        "coherence_clipped": [],
+        "drivers": [
+          {
+            "input": "p_ps_tor",
+            "label": "NOAA ProbTor",
+            "value": 0.0,
+            "log_odds": -1.1173
+          },
+          {
+            "input": "p_maxllaz",
+            "label": "low-level rotation (max azimuthal shear)",
+            "value": 0.0010000000474974513,
+            "log_odds": -0.6215
+          },
+          {
+            "input": "p_ps_wind",
+            "label": "NOAA ProbWind",
+            "value": 0.0,
+            "log_odds": -0.4521
+          },
+          {
+            "input": "p_p98llaz",
+            "label": "low-level rotation (98th pct)",
+            "value": 0.0010000000474974513,
+            "log_odds": -0.4071
+          },
+          {
+            "input": "p_wetbulb_0c_hgt",
+            "label": "wet-bulb zero height",
+            "value": 13.399999618530273,
+            "log_odds": -0.3752
+          }
+        ],
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "05a06c843c87c99e10e95bfea8f7d542b9d9e5ec14151cfe4dc1252715b3a4ba",
+        "input_sha256": "2f2afd9d12eb1941df1067e65dbbdb508e31eb33c3602a9f00e041110e8c46d7",
+        "inputs": {
+          "p_ps": 0.0,
+          "p_ps_tor": 0.0,
+          "p_ps_hail": 0.0,
+          "p_ps_wind": 0.0,
+          "p_ps_severe": 0.0,
+          "p_mucape": 2424.0,
+          "p_mlcape": 1625.0,
+          "p_mlcin": -1.0,
+          "p_ebshear": 24.0,
+          "p_srh01": 25.0,
+          "p_mesh": 0.07000000029802322,
+          "p_vil_density": 0.0,
+          "p_flash_rate": 1.0,
+          "p_flash_density": 0.05999999865889549,
+          "p_maxllaz": 0.0010000000474974513,
+          "p_p98llaz": 0.0010000000474974513,
+          "p_p98mlaz": 0.0010000000474974513,
+          "p_lja": 0.0,
+          "p_size": 135.0,
+          "p_motion_east": 1.5,
+          "p_motion_south": -5.0,
+          "p_pwat": 2.299999952316284,
+          "p_cape_m10m30": 526.0,
+          "p_meanwind_1_3kmagl": 12.0,
+          "p_wetbulb_0c_hgt": 13.399999618530273,
+          "p_avg_beam_hgt": 13.989999771118164,
+          "p_maxrc_emiss": 4.300000190734863,
+          "p_maxrc_icecf": null,
+          "e_age_min": 30.0,
+          "e_n_steps": 2.0,
+          "e_rot_sustained_min": 0.0,
+          "e_motion_speed": 5.220153331756592,
+          "e_motion_dir_deg": 16.699243545532227,
+          "e_maxllaz_delta": -0.0010000000474974513,
+          "e_maxllaz_max": 0.0020000000949949026,
+          "e_maxllaz_mean": 0.001500000013038516,
+          "e_maxllaz_slope": -0.0010000000474974513,
+          "e_p98llaz_delta": -0.0010000000474974513,
+          "e_p98llaz_max": 0.0020000000949949026,
+          "e_p98llaz_mean": 0.001500000013038516,
+          "e_p98llaz_slope": -0.0010000000474974513,
+          "e_ps_tor_delta": 0.0,
+          "e_ps_tor_max": 0.0,
+          "e_ps_tor_mean": 0.0,
+          "e_ps_tor_slope": 0.0,
+          "e_ps_delta": 0.0,
+          "e_ps_max": 0.0,
+          "e_ps_mean": 0.0,
+          "e_ps_slope": 0.0,
+          "e_mesh_delta": -0.25999999046325684,
+          "e_mesh_max": 0.33000001311302185,
+          "e_mesh_mean": 0.20000000298023224,
+          "e_mesh_slope": -0.25999999046325684,
+          "e_flash_rate_delta": 0.0,
+          "e_flash_rate_max": 1.0,
+          "e_flash_rate_mean": 1.0,
+          "e_flash_rate_slope": 0.0,
+          "e_size_delta": -78.0,
+          "e_size_max": 213.0,
+          "e_size_mean": 174.0,
+          "e_size_slope": -78.0,
+          "h80_hrrr_cape": 1640.0,
+          "h80_hrrr_cin": -3.6183464527130127,
+          "h80_hrrr_srh01": 42.0,
+          "h80_hrrr_srh03": 129.0,
+          "h80_hrrr_shear06": 10.649022102355957,
+          "h80_hrrr_shear01": 4.301852703094482,
+          "h80_hrrr_pwat": 46.5461311340332,
+          "h80_hrrr_t2m": 298.3471984863281,
+          "h80_hrrr_td2m": 296.37457275390625,
+          "h80_hrrr_refc": -10.0,
+          "h80_hrrr_stp": 0.0,
+          "h80_hrrr_srh05_est": 27.299999237060547,
+          "c80_tau": null,
+          "c80_grad_tau": null,
+          "c80_torsion": null,
+          "c80_alignment": null,
+          "c80_S_over_Gamma": null,
+          "c80_Da": null,
+          "c80_tau_x_maxllaz": null,
+          "c80_alignment_x_cape": null,
+          "c80_torsion_x_srh": null,
+          "c80_singularity_count": null,
+          "h9_mlcape_at": null,
+          "h9_mlcape_max27": null,
+          "h9_mlcape_mean27": null,
+          "h9_mlcape_max63": null,
+          "h9_mucape_at": null,
+          "h9_mucape_max27": null,
+          "h9_mucape_mean27": null,
+          "h9_mucape_max63": null,
+          "h9_mlcin_at": null,
+          "h9_mlcin_max27": null,
+          "h9_mlcin_mean27": null,
+          "h9_mlcin_max63": null,
+          "h9_srh_01_at": null,
+          "h9_srh_01_max27": null,
+          "h9_srh_01_mean27": null,
+          "h9_srh_01_max63": null,
+          "h9_srh_03_at": null,
+          "h9_srh_03_max27": null,
+          "h9_srh_03_mean27": null,
+          "h9_srh_03_max63": null,
+          "h9_refc_at": null,
+          "h9_refc_max27": null,
+          "h9_refc_mean27": null,
+          "h9_refc_max63": null,
+          "h9_pwat_at": null,
+          "h9_pwat_max27": null,
+          "h9_pwat_mean27": null,
+          "h9_pwat_max63": null,
+          "h9_td_dep_at": null,
+          "h9_td_dep_max27": null,
+          "h9_td_dep_mean27": null,
+          "h9_td_dep_max63": null,
+          "h9_shear_06_at": null,
+          "h9_shear_06_max27": null,
+          "h9_shear_06_mean27": null,
+          "h9_shear_06_max63": null,
+          "h9_shear_01_at": null,
+          "h9_shear_01_max27": null,
+          "h9_shear_01_mean27": null,
+          "h9_shear_01_max63": null,
+          "h9_storm_speed_at": null,
+          "h9_storm_speed_max27": null,
+          "h9_storm_speed_mean27": null,
+          "h9_storm_speed_max63": null,
+          "h9_stp_at": null,
+          "h9_stp_max27": null,
+          "h9_stp_mean27": null,
+          "h9_stp_max63": null,
+          "h9_shear01_streamwise": null,
+          "h9_shear06_storm_angle": null,
+          "c9_pde_9km_tau": null,
+          "c9_pde_9km_grad": null,
+          "c9_pde_9km_align": null,
+          "c9_pde_9km_torsion": null,
+          "c9_pde_27km_tau": null,
+          "c9_pde_27km_grad": null,
+          "c9_pde_27km_align": null,
+          "c9_pde_27km_torsion": null,
+          "c9_pde_81km_tau": null,
+          "c9_pde_81km_grad": null,
+          "c9_pde_81km_align": null,
+          "c9_pde_81km_torsion": null,
+          "c9_gauss_9km_tau": null,
+          "c9_gauss_9km_grad": null,
+          "c9_gauss_9km_align": null,
+          "c9_gauss_9km_torsion": null,
+          "c9_gauss_27km_tau": null,
+          "c9_gauss_27km_grad": null,
+          "c9_gauss_27km_align": null,
+          "c9_gauss_27km_torsion": null,
+          "c9_gauss_81km_tau": null,
+          "c9_gauss_81km_grad": null,
+          "c9_gauss_81km_align": null,
+          "c9_gauss_81km_torsion": null,
+          "c9_S_over_Gamma": null,
+          "c9_tau27_max27": null,
+          "w_tor_warning_active": 0.0,
+          "w_minutes_since_issue": null
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.74,
+              24.17
+            ],
+            [
+              -83.69,
+              24.17
+            ],
+            [
+              -83.67,
+              24.16
+            ],
+            [
+              -83.64,
+              24.1
+            ],
+            [
+              -83.64,
+              24.07
+            ],
+            [
+              -83.6,
+              24.05
+            ],
+            [
+              -83.69,
+              24.05
+            ],
+            [
+              -83.69,
+              24.06
+            ],
+            [
+              -83.71,
+              24.08
+            ],
+            [
+              -83.73,
+              24.08
+            ],
+            [
+              -83.77,
+              24.13
+            ],
+            [
+              -83.77,
+              24.15
+            ],
+            [
+              -83.74,
+              24.17
+            ]
+          ]
+        ]
+      },
+      "raw_probability": 2.5206654096934293e-05,
+      "uncertainty_class": "tight",
+      "abstained": false,
+      "abstain_reason": null,
+      "gateway_mode": "NORMAL",
+      "calibrated": true,
+      "receipt": {
+        "spec": "hazardpulse/forecast/v1",
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "3d71324114a0d9a8645463d9f885c87d9db3447155f69e0e9645e255926c5f26",
+        "input_sha256": "2f2afd9d12eb1941df1067e65dbbdb508e31eb33c3602a9f00e041110e8c46d7",
+        "issued_at": "2026-12-02T13:39:59Z",
+        "raw_probability": 2.5206654096934293e-05,
+        "probability": 0.0003,
+        "confidence_lo": 0.0,
+        "confidence_hi": 0.0003,
+        "uncertainty_class": "tight",
+        "ood_score": null,
+        "ood_flag": false,
+        "abstained": false,
+        "abstain_reason": null,
+        "gateway_mode": "NORMAL",
+        "coverage_target": 0.9,
+        "receipt_sha256": "e9bff4b8545866448828f74fd80989f111d259e640ca86b05c593588afc664be",
+        "signature": {
+          "alg": "ed25519",
+          "sig": "b822fa81a3ee27903eebfeeca30df38a3c70eebd1cd7604ec81f000562556afca0c5bb97181222b0d4556f49fc47635ad9fcc329c3f6581456e20c6a84683b09"
+        },
+        "binds": {
+          "model_sha256": "sha256 of the canonical JSON {model_sha256, calibrator_sha256}",
+          "input_sha256": "sha256 of the canonical JSON {input: value} over the payload's feature_names (v3_serving.input_digest of v3.inputs)"
+        }
+      },
+      "receipt_sha256": "e9bff4b8545866448828f74fd80989f111d259e640ca86b05c593588afc664be",
+      "calibrator_sha256": "9ed1d9659fa35e0d94ddc9dac091ca90c9000d11c57ccf003249f079d56e039c",
+      "t2b_shadow": {
+        "probability_60min": 2.034431307084388e-05,
+        "p60_w": {
+          "margin": -4.172784707166339,
+          "served": 2.5206654096934293e-05,
+          "recal": 2.034431307084388e-05
+        },
+        "p60": {
+          "margin": -4.265780087723808,
+          "served": 2.1755595638945248e-05,
+          "recal": 1.6734714839615218e-05
+        },
+        "p30": {
+          "margin": -5.050508932839311,
+          "served": 5.5468531413472525e-06,
+          "recal": 7.3612202382592885e-06
+        },
+        "p90": {
+          "margin": -4.108347893793974,
+          "served": 3.108220125513487e-05,
+          "recal": 2.125379129950957e-05
+        }
+      }
+    },
+    {
+      "storm_id": "91255",
+      "lat": 31.3735,
+      "lon": -110.0641,
+      "motion_east": 4.9,
+      "motion_south": -14.0,
+      "valid_time": "20261202_133632 UTC",
+      "tornado_probability": 0.0002,
+      "risk_band": "minimal",
+      "ps_tor": 0.0,
+      "ps": 0.0,
+      "mucape": 154.0,
+      "ebshear": 30.0,
+      "srh01": 44.0,
+      "maxllaz": 0.004,
+      "mesh": 0.0,
+      "flash_rate": 0.0,
+      "top_features": [
+        {
+          "name": "mixed-layer CAPE",
+          "value": 45.0,
+          "log_odds": -3.1615
+        },
+        {
+          "name": "NOAA ProbTor",
+          "value": 0.0,
+          "log_odds": -1.097
+        },
+        {
+          "name": "VIL density",
+          "value": 0.0,
+          "log_odds": -0.7663
+        },
+        {
+          "name": "storm motion (east)",
+          "value": 4.9,
+          "log_odds": -0.4848
+        },
+        {
+          "name": "NOAA ProbWind",
+          "value": 1.0,
+          "log_odds": -0.4781
+        }
+      ],
+      "model_scores": {
+        "v3_p60": 4.187720417458205e-06,
+        "calibrated": true,
+        "model": "v3_w"
+      },
+      "coherence_score": 0.0,
+      "coherence_diagnostics": {
+        "tau": 3.6077494621276855,
+        "grad_tau": 0.10643982887268066,
+        "torsion": -0.057084325700998306,
+        "alignment": 9.407517433166504,
+        "S_field": 1.0962097644805908,
+        "Gamma_field": 0.19733946025371552,
+        "S_over_Gamma": 5.5549445152282715,
+        "Da": 9.529716491699219,
+        "E_coh": 0.2486024796962738,
+        "singularity_count": 2.0,
+        "singularity_conditions_met": 2,
+        "singularity_detail": {
+          "s_over_gamma": true,
+          "high_gradient": false,
+          "high_torsion": false,
+          "positive_alignment": true,
+          "high_damkohler": false
+        }
+      },
+      "scoring_tier": "tier1_v3",
+      "coherence_source": "hrrr",
+      "model_version": "tornado_v3-05a06c843c87",
+      "track_length": 1,
+      "confidence_lo": 0.0,
+      "confidence_hi": 0.0002,
+      "v3": {
+        "event": "a tornado report within 10 km of this storm's tracked radar polygon",
+        "probability_60min": 4.187720417458205e-06,
+        "probability_30min": 3.978660966137274e-06,
+        "probability_90min": 2.0842883236028397e-05,
+        "probability_ef2plus_60min": 9.424611455520297e-07,
+        "probability_band_60min": [
+          1.65e-06,
+          3.29e-06
+        ],
+        "probability_band_60min_kind": "Venn-Abers pair (not a coverage interval)",
+        "model": "v3_w",
+        "nws_warning": {
+          "active": false,
+          "minutes_since_issue": null
+        },
+        "nws_feed_error": null,
+        "hrrr_analysis": null,
+        "coherence_clipped": [],
+        "drivers": [
+          {
+            "input": "p_mlcape",
+            "label": "mixed-layer CAPE",
+            "value": 45.0,
+            "log_odds": -3.1615
+          },
+          {
+            "input": "p_ps_tor",
+            "label": "NOAA ProbTor",
+            "value": 0.0,
+            "log_odds": -1.097
+          },
+          {
+            "input": "p_vil_density",
+            "label": "VIL density",
+            "value": 0.0,
+            "log_odds": -0.7663
+          },
+          {
+            "input": "p_motion_east",
+            "label": "storm motion (east)",
+            "value": 4.900000095367432,
+            "log_odds": -0.4848
+          },
+          {
+            "input": "p_ps_wind",
+            "label": "NOAA ProbWind",
+            "value": 1.0,
+            "log_odds": -0.4781
+          }
+        ],
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "05a06c843c87c99e10e95bfea8f7d542b9d9e5ec14151cfe4dc1252715b3a4ba",
+        "input_sha256": "6b2446e48a4cbe56b5bba54620791b12d669d477aaba82d473220fd608d60b27",
+        "inputs": {
+          "p_ps": 0.0,
+          "p_ps_tor": 0.0,
+          "p_ps_hail": 0.0,
+          "p_ps_wind": 1.0,
+          "p_ps_severe": 1.0,
+          "p_mucape": 154.0,
+          "p_mlcape": 45.0,
+          "p_mlcin": 0.0,
+          "p_ebshear": 30.0,
+          "p_srh01": 44.0,
+          "p_mesh": 0.0,
+          "p_vil_density": 0.0,
+          "p_flash_rate": 0.0,
+          "p_flash_density": 0.0,
+          "p_maxllaz": 0.004000000189989805,
+          "p_p98llaz": 0.003000000026077032,
+          "p_p98mlaz": 0.0010000000474974513,
+          "p_lja": 0.0,
+          "p_size": 252.0,
+          "p_motion_east": 4.900000095367432,
+          "p_motion_south": -14.0,
+          "p_pwat": 0.800000011920929,
+          "p_cape_m10m30": 5.0,
+          "p_meanwind_1_3kmagl": 53.0,
+          "p_wetbulb_0c_hgt": 4.400000095367432,
+          "p_avg_beam_hgt": 2.9800000190734863,
+          "p_maxrc_emiss": 0.5,
+          "p_maxrc_icecf": null,
+          "e_age_min": 0.0,
+          "e_n_steps": 1.0,
+          "e_rot_sustained_min": 30.0,
+          "e_motion_speed": 14.832734107971191,
+          "e_motion_dir_deg": 19.29004669189453,
+          "e_maxllaz_delta": 0.0,
+          "e_maxllaz_max": 0.004000000189989805,
+          "e_maxllaz_mean": 0.004000000189989805,
+          "e_maxllaz_slope": 0.0,
+          "e_p98llaz_delta": 0.0,
+          "e_p98llaz_max": 0.003000000026077032,
+          "e_p98llaz_mean": 0.003000000026077032,
+          "e_p98llaz_slope": 0.0,
+          "e_ps_tor_delta": 0.0,
+          "e_ps_tor_max": 0.0,
+          "e_ps_tor_mean": 0.0,
+          "e_ps_tor_slope": 0.0,
+          "e_ps_delta": 0.0,
+          "e_ps_max": 0.0,
+          "e_ps_mean": 0.0,
+          "e_ps_slope": 0.0,
+          "e_mesh_delta": 0.0,
+          "e_mesh_max": 0.0,
+          "e_mesh_mean": 0.0,
+          "e_mesh_slope": 0.0,
+          "e_flash_rate_delta": 0.0,
+          "e_flash_rate_max": 0.0,
+          "e_flash_rate_mean": 0.0,
+          "e_flash_rate_slope": 0.0,
+          "e_size_delta": 0.0,
+          "e_size_max": 252.0,
+          "e_size_mean": 252.0,
+          "e_size_slope": 0.0,
+          "h80_hrrr_cape": 480.0,
+          "h80_hrrr_cin": -5.990111351013184,
+          "h80_hrrr_srh01": 289.0,
+          "h80_hrrr_srh03": 342.0,
+          "h80_hrrr_shear06": 38.600433349609375,
+          "h80_hrrr_shear01": 16.378843307495117,
+          "h80_hrrr_pwat": 19.030473709106445,
+          "h80_hrrr_t2m": 284.6089172363281,
+          "h80_hrrr_td2m": 283.30474853515625,
+          "h80_hrrr_refc": 45.5625,
+          "h80_hrrr_stp": 0.924799919128418,
+          "h80_hrrr_srh05_est": 187.84999084472656,
+          "c80_tau": null,
+          "c80_grad_tau": null,
+          "c80_torsion": null,
+          "c80_alignment": null,
+          "c80_S_over_Gamma": null,
+          "c80_Da": null,
+          "c80_tau_x_maxllaz": null,
+          "c80_alignment_x_cape": null,
+          "c80_torsion_x_srh": null,
+          "c80_singularity_count": null,
+          "h9_mlcape_at": null,
+          "h9_mlcape_max27": null,
+          "h9_mlcape_mean27": null,
+          "h9_mlcape_max63": null,
+          "h9_mucape_at": null,
+          "h9_mucape_max27": null,
+          "h9_mucape_mean27": null,
+          "h9_mucape_max63": null,
+          "h9_mlcin_at": null,
+          "h9_mlcin_max27": null,
+          "h9_mlcin_mean27": null,
+          "h9_mlcin_max63": null,
+          "h9_srh_01_at": null,
+          "h9_srh_01_max27": null,
+          "h9_srh_01_mean27": null,
+          "h9_srh_01_max63": null,
+          "h9_srh_03_at": null,
+          "h9_srh_03_max27": null,
+          "h9_srh_03_mean27": null,
+          "h9_srh_03_max63": null,
+          "h9_refc_at": null,
+          "h9_refc_max27": null,
+          "h9_refc_mean27": null,
+          "h9_refc_max63": null,
+          "h9_pwat_at": null,
+          "h9_pwat_max27": null,
+          "h9_pwat_mean27": null,
+          "h9_pwat_max63": null,
+          "h9_td_dep_at": null,
+          "h9_td_dep_max27": null,
+          "h9_td_dep_mean27": null,
+          "h9_td_dep_max63": null,
+          "h9_shear_06_at": null,
+          "h9_shear_06_max27": null,
+          "h9_shear_06_mean27": null,
+          "h9_shear_06_max63": null,
+          "h9_shear_01_at": null,
+          "h9_shear_01_max27": null,
+          "h9_shear_01_mean27": null,
+          "h9_shear_01_max63": null,
+          "h9_storm_speed_at": null,
+          "h9_storm_speed_max27": null,
+          "h9_storm_speed_mean27": null,
+          "h9_storm_speed_max63": null,
+          "h9_stp_at": null,
+          "h9_stp_max27": null,
+          "h9_stp_mean27": null,
+          "h9_stp_max63": null,
+          "h9_shear01_streamwise": null,
+          "h9_shear06_storm_angle": null,
+          "c9_pde_9km_tau": null,
+          "c9_pde_9km_grad": null,
+          "c9_pde_9km_align": null,
+          "c9_pde_9km_torsion": null,
+          "c9_pde_27km_tau": null,
+          "c9_pde_27km_grad": null,
+          "c9_pde_27km_align": null,
+          "c9_pde_27km_torsion": null,
+          "c9_pde_81km_tau": null,
+          "c9_pde_81km_grad": null,
+          "c9_pde_81km_align": null,
+          "c9_pde_81km_torsion": null,
+          "c9_gauss_9km_tau": null,
+          "c9_gauss_9km_grad": null,
+          "c9_gauss_9km_align": null,
+          "c9_gauss_9km_torsion": null,
+          "c9_gauss_27km_tau": null,
+          "c9_gauss_27km_grad": null,
+          "c9_gauss_27km_align": null,
+          "c9_gauss_27km_torsion": null,
+          "c9_gauss_81km_tau": null,
+          "c9_gauss_81km_grad": null,
+          "c9_gauss_81km_align": null,
+          "c9_gauss_81km_torsion": null,
+          "c9_S_over_Gamma": null,
+          "c9_tau27_max27": null,
+          "w_tor_warning_active": 0.0,
+          "w_minutes_since_issue": null
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -110.11,
+              31.48
+            ],
+            [
+              -110.05,
+              31.48
+            ],
+            [
+              -110.02,
+              31.45
+            ],
+            [
+              -110.01,
+              31.43
+            ],
+            [
+              -110.01,
+              31.34
+            ],
+            [
+              -109.99,
+              31.32
+            ],
+            [
+              -109.98,
+              31.32
+            ],
+            [
+              -109.97,
+              31.3
+            ],
+            [
+              -110.03,
+              31.3
+            ],
+            [
+              -110.06,
+              31.34
+            ],
+            [
+              -110.08,
+              31.34
+            ],
+            [
+              -110.09,
+              31.33
+            ],
+            [
+              -110.1,
+              31.34
+            ],
+            [
+              -110.14,
+              31.33
+            ],
+            [
+              -110.18,
+              31.35
+            ],
+            [
+              -110.16,
+              31.42
+            ],
+            [
+              -110.11,
+              31.48
+            ]
+          ]
+        ]
+      },
+      "raw_probability": 4.187720417458205e-06,
+      "uncertainty_class": "tight",
+      "abstained": false,
+      "abstain_reason": null,
+      "gateway_mode": "NORMAL",
+      "calibrated": true,
+      "receipt": {
+        "spec": "hazardpulse/forecast/v1",
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "3d71324114a0d9a8645463d9f885c87d9db3447155f69e0e9645e255926c5f26",
+        "input_sha256": "6b2446e48a4cbe56b5bba54620791b12d669d477aaba82d473220fd608d60b27",
+        "issued_at": "2026-12-02T13:39:59Z",
+        "raw_probability": 4.187720417458205e-06,
+        "probability": 0.0002,
+        "confidence_lo": 0.0,
+        "confidence_hi": 0.0002,
+        "uncertainty_class": "tight",
+        "ood_score": null,
+        "ood_flag": false,
+        "abstained": false,
+        "abstain_reason": null,
+        "gateway_mode": "NORMAL",
+        "coverage_target": 0.9,
+        "receipt_sha256": "2bb0eac3879384f8e093e5ec91950261c0a2af2e1d4ee14be19380791efea888",
+        "signature": {
+          "alg": "ed25519",
+          "sig": "5deeb0ef94bd71bf0a78c75b49dc68a2c798fd46fc81783259075fea1550b675c0384b0e39b62ecada7280541821b0696d8c273f586112d06d5aae38cab5540b"
+        },
+        "binds": {
+          "model_sha256": "sha256 of the canonical JSON {model_sha256, calibrator_sha256}",
+          "input_sha256": "sha256 of the canonical JSON {input: value} over the payload's feature_names (v3_serving.input_digest of v3.inputs)"
+        }
+      },
+      "receipt_sha256": "2bb0eac3879384f8e093e5ec91950261c0a2af2e1d4ee14be19380791efea888",
+      "calibrator_sha256": "9ed1d9659fa35e0d94ddc9dac091ca90c9000d11c57ccf003249f079d56e039c",
+      "t2b_shadow": {
+        "probability_60min": 3.024827125881656e-06,
+        "p60_w": {
+          "margin": -5.957179315983518,
+          "served": 4.187720417458205e-06,
+          "recal": 3.024827125881656e-06
+        },
+        "p60": {
+          "margin": -5.633452485090855,
+          "served": 5.414032864812945e-06,
+          "recal": 3.624124562342337e-06
+        },
+        "p30": {
+          "margin": -5.372248683782079,
+          "served": 3.978660966137274e-06,
+          "recal": 5.243125704849906e-06
+        },
+        "p90": {
+          "margin": -4.503082154164639,
+          "served": 2.0842883236028397e-05,
+          "recal": 1.3710655226181286e-05
+        }
+      }
+    },
+    {
+      "storm_id": "91257",
+      "lat": 32.58,
+      "lon": -116.105,
+      "motion_east": 1.5,
+      "motion_south": -5.0,
+      "valid_time": "20261202_133632 UTC",
+      "tornado_probability": 0.0002,
+      "risk_band": "minimal",
+      "ps_tor": 0.0,
+      "ps": 0.0,
+      "mucape": 11.0,
+      "ebshear": 8.0,
+      "srh01": 111.0,
+      "maxllaz": 0.007,
+      "mesh": 0.11,
+      "flash_rate": 0.0,
+      "top_features": [
+        {
+          "name": "mixed-layer CAPE",
+          "value": 7.0,
+          "log_odds": -3.6381
+        },
+        {
+          "name": "NOAA ProbTor",
+          "value": 0.0,
+          "log_odds": -1.1747
+        },
+        {
+          "name": "effective bulk shear",
+          "value": 8.0,
+          "log_odds": -0.8425
+        },
+        {
+          "name": "mid-level rotation (98th pct)",
+          "value": 0.0,
+          "log_odds": -0.6031
+        },
+        {
+          "name": "low-level rotation (max azimuthal shear)",
+          "value": 0.007,
+          "log_odds": 0.5568
+        }
+      ],
+      "model_scores": {
+        "v3_p60": 3.1870824365819148e-06,
+        "calibrated": true,
+        "model": "v3_w"
+      },
+      "coherence_score": 0.0,
+      "coherence_diagnostics": {
+        "tau": 2.559540271759033,
+        "grad_tau": 0.1338452249765396,
+        "torsion": -0.034494705498218536,
+        "alignment": 2.242724895477295,
+        "S_field": 0.6496777534484863,
+        "Gamma_field": 0.1823391616344452,
+        "S_over_Gamma": 3.563018321990967,
+        "Da": 11.23953628540039,
+        "E_coh": 0.3532107472419739,
+        "singularity_count": 3.0,
+        "singularity_conditions_met": 3,
+        "singularity_detail": {
+          "s_over_gamma": true,
+          "high_gradient": false,
+          "high_torsion": false,
+          "positive_alignment": true,
+          "high_damkohler": true
+        }
+      },
+      "scoring_tier": "tier1_v3",
+      "coherence_source": "hrrr",
+      "model_version": "tornado_v3-05a06c843c87",
+      "track_length": 1,
+      "confidence_lo": 0.0,
+      "confidence_hi": 0.0002,
+      "v3": {
+        "event": "a tornado report within 10 km of this storm's tracked radar polygon",
+        "probability_60min": 3.1870824365819148e-06,
+        "probability_30min": 3.1870824365819148e-06,
+        "probability_90min": 3.1870824365819148e-06,
+        "probability_ef2plus_60min": 3.051980751991806e-07,
+        "probability_band_60min": [
+          1.65e-06,
+          3.29e-06
+        ],
+        "probability_band_60min_kind": "Venn-Abers pair (not a coverage interval)",
+        "model": "v3_w",
+        "nws_warning": {
+          "active": false,
+          "minutes_since_issue": null
+        },
+        "nws_feed_error": null,
+        "hrrr_analysis": null,
+        "coherence_clipped": [
+          "p30",
+          "p90"
+        ],
+        "drivers": [
+          {
+            "input": "p_mlcape",
+            "label": "mixed-layer CAPE",
+            "value": 7.0,
+            "log_odds": -3.6381
+          },
+          {
+            "input": "p_ps_tor",
+            "label": "NOAA ProbTor",
+            "value": 0.0,
+            "log_odds": -1.1747
+          },
+          {
+            "input": "p_ebshear",
+            "label": "effective bulk shear",
+            "value": 8.0,
+            "log_odds": -0.8425
+          },
+          {
+            "input": "p_p98mlaz",
+            "label": "mid-level rotation (98th pct)",
+            "value": 0.0,
+            "log_odds": -0.6031
+          },
+          {
+            "input": "p_maxllaz",
+            "label": "low-level rotation (max azimuthal shear)",
+            "value": 0.007000000216066837,
+            "log_odds": 0.5568
+          }
+        ],
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "05a06c843c87c99e10e95bfea8f7d542b9d9e5ec14151cfe4dc1252715b3a4ba",
+        "input_sha256": "969400bdf71379e1825351c97fb230e3b9debbd6d009fcef599540b8c3e8c02b",
+        "inputs": {
+          "p_ps": 0.0,
+          "p_ps_tor": 0.0,
+          "p_ps_hail": 0.0,
+          "p_ps_wind": 0.0,
+          "p_ps_severe": 0.0,
+          "p_mucape": 11.0,
+          "p_mlcape": 7.0,
+          "p_mlcin": 0.0,
+          "p_ebshear": 8.0,
+          "p_srh01": 111.0,
+          "p_mesh": 0.10999999940395355,
+          "p_vil_density": 0.0,
+          "p_flash_rate": 0.0,
+          "p_flash_density": 0.0,
+          "p_maxllaz": 0.007000000216066837,
+          "p_p98llaz": 0.007000000216066837,
+          "p_p98mlaz": 0.0,
+          "p_lja": 0.0,
+          "p_size": 48.0,
+          "p_motion_east": 1.5,
+          "p_motion_south": -5.0,
+          "p_pwat": 0.699999988079071,
+          "p_cape_m10m30": 0.0,
+          "p_meanwind_1_3kmagl": 34.0,
+          "p_wetbulb_0c_hgt": 4.199999809265137,
+          "p_avg_beam_hgt": 4.670000076293945,
+          "p_maxrc_emiss": 0.0,
+          "p_maxrc_icecf": null,
+          "e_age_min": 0.0,
+          "e_n_steps": 1.0,
+          "e_rot_sustained_min": 30.0,
+          "e_motion_speed": 5.220153331756592,
+          "e_motion_dir_deg": 16.699243545532227,
+          "e_maxllaz_delta": 0.0,
+          "e_maxllaz_max": 0.007000000216066837,
+          "e_maxllaz_mean": 0.007000000216066837,
+          "e_maxllaz_slope": 0.0,
+          "e_p98llaz_delta": 0.0,
+          "e_p98llaz_max": 0.007000000216066837,
+          "e_p98llaz_mean": 0.007000000216066837,
+          "e_p98llaz_slope": 0.0,
+          "e_ps_tor_delta": 0.0,
+          "e_ps_tor_max": 0.0,
+          "e_ps_tor_mean": 0.0,
+          "e_ps_tor_slope": 0.0,
+          "e_ps_delta": 0.0,
+          "e_ps_max": 0.0,
+          "e_ps_mean": 0.0,
+          "e_ps_slope": 0.0,
+          "e_mesh_delta": 0.0,
+          "e_mesh_max": 0.10999999940395355,
+          "e_mesh_mean": 0.10999999940395355,
+          "e_mesh_slope": 0.0,
+          "e_flash_rate_delta": 0.0,
+          "e_flash_rate_max": 0.0,
+          "e_flash_rate_mean": 0.0,
+          "e_flash_rate_slope": 0.0,
+          "e_size_delta": 0.0,
+          "e_size_max": 48.0,
+          "e_size_mean": 48.0,
+          "e_size_slope": 0.0,
+          "h80_hrrr_cape": 110.0,
+          "h80_hrrr_cin": -1.8106060028076172,
+          "h80_hrrr_srh01": 274.0,
+          "h80_hrrr_srh03": 410.0,
+          "h80_hrrr_shear06": 11.221441268920898,
+          "h80_hrrr_shear01": 6.822195053100586,
+          "h80_hrrr_pwat": 19.170028686523438,
+          "h80_hrrr_t2m": 282.8049011230469,
+          "h80_hrrr_td2m": 281.0584411621094,
+          "h80_hrrr_refc": 37.5625,
+          "h80_hrrr_stp": 0.0,
+          "h80_hrrr_srh05_est": 178.09999084472656,
+          "c80_tau": null,
+          "c80_grad_tau": null,
+          "c80_torsion": null,
+          "c80_alignment": null,
+          "c80_S_over_Gamma": null,
+          "c80_Da": null,
+          "c80_tau_x_maxllaz": null,
+          "c80_alignment_x_cape": null,
+          "c80_torsion_x_srh": null,
+          "c80_singularity_count": null,
+          "h9_mlcape_at": null,
+          "h9_mlcape_max27": null,
+          "h9_mlcape_mean27": null,
+          "h9_mlcape_max63": null,
+          "h9_mucape_at": null,
+          "h9_mucape_max27": null,
+          "h9_mucape_mean27": null,
+          "h9_mucape_max63": null,
+          "h9_mlcin_at": null,
+          "h9_mlcin_max27": null,
+          "h9_mlcin_mean27": null,
+          "h9_mlcin_max63": null,
+          "h9_srh_01_at": null,
+          "h9_srh_01_max27": null,
+          "h9_srh_01_mean27": null,
+          "h9_srh_01_max63": null,
+          "h9_srh_03_at": null,
+          "h9_srh_03_max27": null,
+          "h9_srh_03_mean27": null,
+          "h9_srh_03_max63": null,
+          "h9_refc_at": null,
+          "h9_refc_max27": null,
+          "h9_refc_mean27": null,
+          "h9_refc_max63": null,
+          "h9_pwat_at": null,
+          "h9_pwat_max27": null,
+          "h9_pwat_mean27": null,
+          "h9_pwat_max63": null,
+          "h9_td_dep_at": null,
+          "h9_td_dep_max27": null,
+          "h9_td_dep_mean27": null,
+          "h9_td_dep_max63": null,
+          "h9_shear_06_at": null,
+          "h9_shear_06_max27": null,
+          "h9_shear_06_mean27": null,
+          "h9_shear_06_max63": null,
+          "h9_shear_01_at": null,
+          "h9_shear_01_max27": null,
+          "h9_shear_01_mean27": null,
+          "h9_shear_01_max63": null,
+          "h9_storm_speed_at": null,
+          "h9_storm_speed_max27": null,
+          "h9_storm_speed_mean27": null,
+          "h9_storm_speed_max63": null,
+          "h9_stp_at": null,
+          "h9_stp_max27": null,
+          "h9_stp_mean27": null,
+          "h9_stp_max63": null,
+          "h9_shear01_streamwise": null,
+          "h9_shear06_storm_angle": null,
+          "c9_pde_9km_tau": null,
+          "c9_pde_9km_grad": null,
+          "c9_pde_9km_align": null,
+          "c9_pde_9km_torsion": null,
+          "c9_pde_27km_tau": null,
+          "c9_pde_27km_grad": null,
+          "c9_pde_27km_align": null,
+          "c9_pde_27km_torsion": null,
+          "c9_pde_81km_tau": null,
+          "c9_pde_81km_grad": null,
+          "c9_pde_81km_align": null,
+          "c9_pde_81km_torsion": null,
+          "c9_gauss_9km_tau": null,
+          "c9_gauss_9km_grad": null,
+          "c9_gauss_9km_align": null,
+          "c9_gauss_9km_torsion": null,
+          "c9_gauss_27km_tau": null,
+          "c9_gauss_27km_grad": null,
+          "c9_gauss_27km_align": null,
+          "c9_gauss_27km_torsion": null,
+          "c9_gauss_81km_tau": null,
+          "c9_gauss_81km_grad": null,
+          "c9_gauss_81km_align": null,
+          "c9_gauss_81km_torsion": null,
+          "c9_S_over_Gamma": null,
+          "c9_tau27_max27": null,
+          "w_tor_warning_active": 0.0,
+          "w_minutes_since_issue": null
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -116.13,
+              32.62
+            ],
+            [
+              -116.12,
+              32.61
+            ],
+            [
+              -116.08,
+              32.61
+            ],
+            [
+              -116.08,
+              32.57
+            ],
+            [
+              -116.06,
+              32.53
+            ],
+            [
+              -116.1,
+              32.53
+            ],
+            [
+              -116.1,
+              32.56
+            ],
+            [
+              -116.12,
+              32.58
+            ],
+            [
+              -116.13,
+              32.57
+            ],
+            [
+              -116.13,
+              32.62
+            ]
+          ]
+        ]
+      },
+      "raw_probability": 3.1870824365819148e-06,
+      "uncertainty_class": "tight",
+      "abstained": false,
+      "abstain_reason": null,
+      "gateway_mode": "NORMAL",
+      "calibrated": true,
+      "receipt": {
+        "spec": "hazardpulse/forecast/v1",
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "3d71324114a0d9a8645463d9f885c87d9db3447155f69e0e9645e255926c5f26",
+        "input_sha256": "969400bdf71379e1825351c97fb230e3b9debbd6d009fcef599540b8c3e8c02b",
+        "issued_at": "2026-12-02T13:39:59Z",
+        "raw_probability": 3.1870824365819148e-06,
+        "probability": 0.0002,
+        "confidence_lo": 0.0,
+        "confidence_hi": 0.0002,
+        "uncertainty_class": "tight",
+        "ood_score": null,
+        "ood_flag": false,
+        "abstained": false,
+        "abstain_reason": null,
+        "gateway_mode": "NORMAL",
+        "coverage_target": 0.9,
+        "receipt_sha256": "b2bbc459eb581ea486c6b7076b8682651267363424821ff09cdd5ce40194a871",
+        "signature": {
+          "alg": "ed25519",
+          "sig": "db20a85566edfafe2c3d727f2c8e99e04c4b4fdda54b0e054c6cb094159483c1b925eff48a4b3c81c0abfb145533d38a7e2e37230ff5a64191d47f3008b62903"
+        },
+        "binds": {
+          "model_sha256": "sha256 of the canonical JSON {model_sha256, calibrator_sha256}",
+          "input_sha256": "sha256 of the canonical JSON {input: value} over the payload's feature_names (v3_serving.input_digest of v3.inputs)"
+        }
+      },
+      "receipt_sha256": "b2bbc459eb581ea486c6b7076b8682651267363424821ff09cdd5ce40194a871",
+      "calibrator_sha256": "9ed1d9659fa35e0d94ddc9dac091ca90c9000d11c57ccf003249f079d56e039c",
+      "t2b_shadow": {
+        "probability_60min": 2.2635149595399434e-06,
+        "p60_w": {
+          "margin": -6.2286218368909205,
+          "served": 3.1870824365819148e-06,
+          "recal": 2.2635149595399434e-06
+        },
+        "p60": {
+          "margin": -6.421252159596717,
+          "served": 2.429831989212705e-06,
+          "recal": 1.5013699022468758e-06
+        },
+        "p30": {
+          "margin": -5.178964688827404,
+          "served": 4.857698017333202e-06,
+          "recal": 6.428594329400779e-06
+        },
+        "p90": {
+          "margin": -6.594181510099737,
+          "served": 2.509241140245491e-06,
+          "recal": 1.3443746088448614e-06
+        }
+      }
+    },
+    {
+      "storm_id": "91260",
+      "lat": 40.428,
+      "lon": -81.374,
+      "motion_east": 1.5,
+      "motion_south": -5.0,
+      "valid_time": "20261202_133632 UTC",
+      "tornado_probability": 0.0001,
+      "risk_band": "minimal",
+      "ps_tor": 0.0,
+      "ps": 0.0,
+      "mucape": 0.0,
+      "ebshear": 0.0,
+      "srh01": 64.0,
+      "maxllaz": 0.0,
+      "mesh": 0.13,
+      "flash_rate": 0.0,
+      "top_features": [
+        {
+          "name": "mixed-layer CAPE",
+          "value": 0.0,
+          "log_odds": -2.6047
+        },
+        {
+          "name": "NOAA ProbTor",
+          "value": 0.0,
+          "log_odds": -1.1567
+        },
+        {
+          "name": "effective bulk shear",
+          "value": 0.0,
+          "log_odds": -0.7386
+        },
+        {
+          "name": "mid-level rotation (98th pct)",
+          "value": 0.0,
+          "log_odds": -0.6176
+        },
+        {
+          "name": "NOAA ProbWind",
+          "value": 0.0,
+          "log_odds": -0.4717
+        }
+      ],
+      "model_scores": {
+        "v3_p60": 1.7471496323234414e-06,
+        "calibrated": true,
+        "model": "v3_w"
+      },
+      "coherence_score": 0.0,
+      "coherence_diagnostics": {
+        "tau": 2.160062074661255,
+        "grad_tau": 0.13839958608150482,
+        "torsion": -0.05589534342288971,
+        "alignment": -2.439727306365967,
+        "S_field": 0.3957558274269104,
+        "Gamma_field": 0.16882486641407013,
+        "S_over_Gamma": 2.344179630279541,
+        "Da": 10.065776824951172,
+        "E_coh": 0.5933493971824646,
+        "singularity_count": 2.0,
+        "singularity_conditions_met": 2,
+        "singularity_detail": {
+          "s_over_gamma": true,
+          "high_gradient": false,
+          "high_torsion": false,
+          "positive_alignment": false,
+          "high_damkohler": true
+        }
+      },
+      "scoring_tier": "tier1_v3",
+      "coherence_source": "hrrr",
+      "model_version": "tornado_v3-05a06c843c87",
+      "track_length": 1,
+      "confidence_lo": 0.0,
+      "confidence_hi": 0.0001,
+      "v3": {
+        "event": "a tornado report within 10 km of this storm's tracked radar polygon",
+        "probability_60min": 1.7471496323234414e-06,
+        "probability_30min": 1.5285473100068476e-06,
+        "probability_90min": 1.7471496323234414e-06,
+        "probability_ef2plus_60min": 2.4527202086148624e-07,
+        "probability_band_60min": [
+          0.0,
+          2.44e-06
+        ],
+        "probability_band_60min_kind": "Venn-Abers pair (not a coverage interval)",
+        "model": "v3_w",
+        "nws_warning": {
+          "active": false,
+          "minutes_since_issue": null
+        },
+        "nws_feed_error": null,
+        "hrrr_analysis": null,
+        "coherence_clipped": [
+          "p90"
+        ],
+        "drivers": [
+          {
+            "input": "p_mlcape",
+            "label": "mixed-layer CAPE",
+            "value": 0.0,
+            "log_odds": -2.6047
+          },
+          {
+            "input": "p_ps_tor",
+            "label": "NOAA ProbTor",
+            "value": 0.0,
+            "log_odds": -1.1567
+          },
+          {
+            "input": "p_ebshear",
+            "label": "effective bulk shear",
+            "value": 0.0,
+            "log_odds": -0.7386
+          },
+          {
+            "input": "p_p98mlaz",
+            "label": "mid-level rotation (98th pct)",
+            "value": 0.0,
+            "log_odds": -0.6176
+          },
+          {
+            "input": "p_ps_wind",
+            "label": "NOAA ProbWind",
+            "value": 0.0,
+            "log_odds": -0.4717
+          }
+        ],
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "05a06c843c87c99e10e95bfea8f7d542b9d9e5ec14151cfe4dc1252715b3a4ba",
+        "input_sha256": "8099608632f35a49cd31fe071a5327d4ca4921daced03670b62305398819fb16",
+        "inputs": {
+          "p_ps": 0.0,
+          "p_ps_tor": 0.0,
+          "p_ps_hail": 0.0,
+          "p_ps_wind": 0.0,
+          "p_ps_severe": 0.0,
+          "p_mucape": 0.0,
+          "p_mlcape": 0.0,
+          "p_mlcin": 0.0,
+          "p_ebshear": 0.0,
+          "p_srh01": 64.0,
+          "p_mesh": 0.12999999523162842,
+          "p_vil_density": 0.0,
+          "p_flash_rate": 0.0,
+          "p_flash_density": 0.0,
+          "p_maxllaz": 0.0,
+          "p_p98llaz": 0.0,
+          "p_p98mlaz": 0.0,
+          "p_lja": 0.0,
+          "p_size": 90.0,
+          "p_motion_east": 1.5,
+          "p_motion_south": -5.0,
+          "p_pwat": 0.4000000059604645,
+          "p_cape_m10m30": 0.0,
+          "p_meanwind_1_3kmagl": 24.0,
+          "p_wetbulb_0c_hgt": 1.100000023841858,
+          "p_avg_beam_hgt": 5.360000133514404,
+          "p_maxrc_emiss": 0.0,
+          "p_maxrc_icecf": null,
+          "e_age_min": 0.0,
+          "e_n_steps": 1.0,
+          "e_rot_sustained_min": 0.0,
+          "e_motion_speed": 5.220153331756592,
+          "e_motion_dir_deg": 16.699243545532227,
+          "e_maxllaz_delta": 0.0,
+          "e_maxllaz_max": 0.0,
+          "e_maxllaz_mean": 0.0,
+          "e_maxllaz_slope": 0.0,
+          "e_p98llaz_delta": 0.0,
+          "e_p98llaz_max": 0.0,
+          "e_p98llaz_mean": 0.0,
+          "e_p98llaz_slope": 0.0,
+          "e_ps_tor_delta": 0.0,
+          "e_ps_tor_max": 0.0,
+          "e_ps_tor_mean": 0.0,
+          "e_ps_tor_slope": 0.0,
+          "e_ps_delta": 0.0,
+          "e_ps_max": 0.0,
+          "e_ps_mean": 0.0,
+          "e_ps_slope": 0.0,
+          "e_mesh_delta": 0.0,
+          "e_mesh_max": 0.12999999523162842,
+          "e_mesh_mean": 0.12999999523162842,
+          "e_mesh_slope": 0.0,
+          "e_flash_rate_delta": 0.0,
+          "e_flash_rate_max": 0.0,
+          "e_flash_rate_mean": 0.0,
+          "e_flash_rate_slope": 0.0,
+          "e_size_delta": 0.0,
+          "e_size_max": 90.0,
+          "e_size_mean": 90.0,
+          "e_size_slope": 0.0,
+          "h80_hrrr_cape": 0.0,
+          "h80_hrrr_cin": 0.0,
+          "h80_hrrr_srh01": 140.0,
+          "h80_hrrr_srh03": 214.0,
+          "h80_hrrr_shear06": 23.2194766998291,
+          "h80_hrrr_shear01": 10.387312889099121,
+          "h80_hrrr_pwat": 6.937889099121094,
+          "h80_hrrr_t2m": 270.8030090332031,
+          "h80_hrrr_td2m": 269.3911437988281,
+          "h80_hrrr_refc": -10.0,
+          "h80_hrrr_stp": 0.0,
+          "h80_hrrr_srh05_est": 91.0,
+          "c80_tau": null,
+          "c80_grad_tau": null,
+          "c80_torsion": null,
+          "c80_alignment": null,
+          "c80_S_over_Gamma": null,
+          "c80_Da": null,
+          "c80_tau_x_maxllaz": null,
+          "c80_alignment_x_cape": null,
+          "c80_torsion_x_srh": null,
+          "c80_singularity_count": null,
+          "h9_mlcape_at": null,
+          "h9_mlcape_max27": null,
+          "h9_mlcape_mean27": null,
+          "h9_mlcape_max63": null,
+          "h9_mucape_at": null,
+          "h9_mucape_max27": null,
+          "h9_mucape_mean27": null,
+          "h9_mucape_max63": null,
+          "h9_mlcin_at": null,
+          "h9_mlcin_max27": null,
+          "h9_mlcin_mean27": null,
+          "h9_mlcin_max63": null,
+          "h9_srh_01_at": null,
+          "h9_srh_01_max27": null,
+          "h9_srh_01_mean27": null,
+          "h9_srh_01_max63": null,
+          "h9_srh_03_at": null,
+          "h9_srh_03_max27": null,
+          "h9_srh_03_mean27": null,
+          "h9_srh_03_max63": null,
+          "h9_refc_at": null,
+          "h9_refc_max27": null,
+          "h9_refc_mean27": null,
+          "h9_refc_max63": null,
+          "h9_pwat_at": null,
+          "h9_pwat_max27": null,
+          "h9_pwat_mean27": null,
+          "h9_pwat_max63": null,
+          "h9_td_dep_at": null,
+          "h9_td_dep_max27": null,
+          "h9_td_dep_mean27": null,
+          "h9_td_dep_max63": null,
+          "h9_shear_06_at": null,
+          "h9_shear_06_max27": null,
+          "h9_shear_06_mean27": null,
+          "h9_shear_06_max63": null,
+          "h9_shear_01_at": null,
+          "h9_shear_01_max27": null,
+          "h9_shear_01_mean27": null,
+          "h9_shear_01_max63": null,
+          "h9_storm_speed_at": null,
+          "h9_storm_speed_max27": null,
+          "h9_storm_speed_mean27": null,
+          "h9_storm_speed_max63": null,
+          "h9_stp_at": null,
+          "h9_stp_max27": null,
+          "h9_stp_mean27": null,
+          "h9_stp_max63": null,
+          "h9_shear01_streamwise": null,
+          "h9_shear06_storm_angle": null,
+          "c9_pde_9km_tau": null,
+          "c9_pde_9km_grad": null,
+          "c9_pde_9km_align": null,
+          "c9_pde_9km_torsion": null,
+          "c9_pde_27km_tau": null,
+          "c9_pde_27km_grad": null,
+          "c9_pde_27km_align": null,
+          "c9_pde_27km_torsion": null,
+          "c9_pde_81km_tau": null,
+          "c9_pde_81km_grad": null,
+          "c9_pde_81km_align": null,
+          "c9_pde_81km_torsion": null,
+          "c9_gauss_9km_tau": null,
+          "c9_gauss_9km_grad": null,
+          "c9_gauss_9km_align": null,
+          "c9_gauss_9km_torsion": null,
+          "c9_gauss_27km_tau": null,
+          "c9_gauss_27km_grad": null,
+          "c9_gauss_27km_align": null,
+          "c9_gauss_27km_torsion": null,
+          "c9_gauss_81km_tau": null,
+          "c9_gauss_81km_grad": null,
+          "c9_gauss_81km_align": null,
+          "c9_gauss_81km_torsion": null,
+          "c9_S_over_Gamma": null,
+          "c9_tau27_max27": null,
+          "w_tor_warning_active": 0.0,
+          "w_minutes_since_issue": null
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81.41,
+              40.46
+            ],
+            [
+              -81.32,
+              40.46
+            ],
+            [
+              -81.32,
+              40.38
+            ],
+            [
+              -81.41,
+              40.38
+            ],
+            [
+              -81.41,
+              40.46
+            ]
+          ]
+        ]
+      },
+      "raw_probability": 1.7471496323234414e-06,
+      "uncertainty_class": "tight",
+      "abstained": false,
+      "abstain_reason": null,
+      "gateway_mode": "NORMAL",
+      "calibrated": true,
+      "receipt": {
+        "spec": "hazardpulse/forecast/v1",
+        "model_version": "tornado_v3-05a06c843c87",
+        "model_sha256": "3d71324114a0d9a8645463d9f885c87d9db3447155f69e0e9645e255926c5f26",
+        "input_sha256": "8099608632f35a49cd31fe071a5327d4ca4921daced03670b62305398819fb16",
+        "issued_at": "2026-12-02T13:39:59Z",
+        "raw_probability": 1.7471496323234414e-06,
+        "probability": 0.0001,
+        "confidence_lo": 0.0,
+        "confidence_hi": 0.0001,
+        "uncertainty_class": "tight",
+        "ood_score": null,
+        "ood_flag": false,
+        "abstained": false,
+        "abstain_reason": null,
+        "gateway_mode": "NORMAL",
+        "coverage_target": 0.9,
+        "receipt_sha256": "f6c966451323ec1bb812d891f8339da96d5061f165df6baa98764d88bb564275",
+        "signature": {
+          "alg": "ed25519",
+          "sig": "f665cc3d094f82171f57d64b3d4b1024734d135863f759c768685aecece09808f2f9b9e421d44d5aab2fbc76e256f01c92663890c61b93552b86de77f4400c05"
+        },
+        "binds": {
+          "model_sha256": "sha256 of the canonical JSON {model_sha256, calibrator_sha256}",
+          "input_sha256": "sha256 of the canonical JSON {input: value} over the payload's feature_names (v3_serving.input_digest of v3.inputs)"
+        }
+      },
+      "receipt_sha256": "f6c966451323ec1bb812d891f8339da96d5061f165df6baa98764d88bb564275",
+      "calibrator_sha256": "9ed1d9659fa35e0d94ddc9dac091ca90c9000d11c57ccf003249f079d56e039c",
+      "t2b_shadow": {
+        "probability_60min": 1.1955757706149646e-06,
+        "p60_w": {
+          "margin": -6.826201051184433,
+          "served": 1.7471496323234414e-06,
+          "recal": 1.1955757706149646e-06
+        },
+        "p60": {
+          "margin": -7.0308854278365285,
+          "served": 1.3071372828205508e-06,
+          "recal": 7.591466334687047e-07
+        },
+        "p30": {
+          "margin": -6.298513851614003,
+          "served": 1.5285473100068476e-06,
+          "recal": 1.974020778428089e-06
+        },
+        "p90": {
+          "margin": -7.465732872751313,
+          "served": 1.038330640484385e-06,
+          "recal": 5.107035955837741e-07
+        }
+      }
+    }
+  ],
+  "disclaimer": "Independent hazard intelligence platform. Always follow official NWS/USGS guidance.",
+  "updated_at": "2026-12-02T13:39:59.344443Z",
+  "recent_predictions": [
+    {
+      "timestamp": "2026-12-02T11:41:56.690575Z",
+      "n_storms": 15,
+      "max_prob": 0.0027,
+      "hash": "66b0e6d3d853976a..."
+    },
+    {
+      "timestamp": "2026-12-02T09:43:57.690274Z",
+      "n_storms": 23,
+      "max_prob": 0.0085,
+      "hash": "b6d386a01a337c43..."
+    },
+    {
+      "timestamp": "2026-12-02T07:45:46.965152Z",
+      "n_storms": 40,
+      "max_prob": 0.0027,
+      "hash": "45a5ca8092aa84c7..."
+    },
+    {
+      "timestamp": "2026-12-02T05:48:03.792853Z",
+      "n_storms": 45,
+      "max_prob": 0.0235,
+      "hash": "2bfa0df5adadc5fd..."
+    },
+    {
+      "timestamp": "2026-12-02T03:50:14.409089Z",
+      "n_storms": 47,
+      "max_prob": 0.0379,
+      "hash": "c1d3c83bd9ce3c9c..."
+    },
+    {
+      "timestamp": "2026-12-02T01:53:11.430476Z",
+      "n_storms": 47,
+      "max_prob": 0.0379,
+      "hash": "880795c7f5bbbdb4..."
+    },
+    {
+      "timestamp": "2026-12-01T23:55:39.085758Z",
+      "n_storms": 43,
+      "max_prob": 0.0027,
+      "hash": "16a1482f8a0cd468..."
+    },
+    {
+      "timestamp": "2026-12-01T21:59:21.495719Z",
+      "n_storms": 38,
+      "max_prob": 0.0027,
+      "hash": "bd122bf8e28dba88..."
+    },
+    {
+      "timestamp": "2026-12-01T20:01:39.781361Z",
+      "n_storms": 41,
+      "max_prob": 0.0027,
+      "hash": "5e770b851b086cfd..."
+    },
+    {
+      "timestamp": "2026-12-01T18:03:53.542274Z",
+      "n_storms": 26,
+      "max_prob": 0.0027,
+      "hash": "5b5146e88a1a2140..."
+    }
+  ],
+  "data_valid_time": "2026-12-02T13:36:32Z",
+  "input_age_at_issue_min": 3.5,
+  "input_gaps": {
+    "census": "newest file",
+    "feed_valid_time": "20261202_133632 UTC",
+    "n_objects": 7,
+    "n_feed_attributes": 48,
+    "absent": [
+      {
+        "input": "p_ps",
+        "label": "ProbSevere severe probability",
+        "source": [
+          "PS"
+        ],
+        "fed": "zero",
+        "model_splits": 196
+      },
+      {
+        "input": "p_vil_density",
+        "label": "VIL density",
+        "source": [
+          "VIL_DENSITY",
+          "VILD"
+        ],
+        "fed": "zero",
+        "model_splits": 486
+      },
+      {
+        "input": "p_maxrc_icecf",
+        "label": "satellite glaciation rate",
+        "source": [
+          "MAXRC_ICECF"
+        ],
+        "fed": "missing",
+        "model_splits": 0
+      }
+    ],
+    "partial": [],
+    "changed_format": [
+      {
+        "input": "p_avg_beam_hgt",
+        "label": "radar beam height",
+        "source": [
+          "AVG_BEAM_HGT"
+        ],
+        "fed": "the bare number",
+        "model_splits": 0,
+        "documented_format": "'4.09 kft / 1.25 km'",
+        "n_objects_not_in_format": 7
+      },
+      {
+        "input": "p_maxrc_emiss",
+        "label": "satellite cloud-top growth",
+        "source": [
+          "MAXRC_EMISS"
+        ],
+        "fed": "the bare number",
+        "model_splits": 0,
+        "documented_format": "'2251Z 1.5%/min (weak)'",
+        "n_objects_not_in_format": 7
+      }
+    ]
+  },
+  "product_coherence": {
+    "rule": "p30 <= p60 <= p90 and p_ef2 <= p60; a product outside its nesting is clipped to p60",
+    "n_storms_with_products": 7,
+    "clipped": {
+      "p30": 1,
+      "p90": 4,
+      "p_ef2": 0
+    },
+    "clipped_rate": {
+      "p30": 0.1429,
+      "p90": 0.5714,
+      "p_ef2": 0.0
+    }
+  },
+  "t2b_shadow": {
+    "status": "ok",
+    "program": "docs/TORNADO_MODEL_PROGRAM.md amendment 11",
+    "published": false,
+    "artifact": "results/models/tornado_v3_recal_t2b.json",
+    "artifact_sha256": "ef146847cc503ce32e5ec9b9939e6f1efb189b9ccfa26ad5ac0384f7b46f079e",
+    "candidates": {
+      "p30": {
+        "a": 1.0546101322649928,
+        "b": -6.4929595908093924,
+        "served_a": 1.0327819630637114,
+        "served_b": -6.886199715574037,
+        "payload": "tornado_v3_w_30.json",
+        "payload_sha256": "c45167a49056eb64fe01c1eecfb8acd8e35f2cae95d9e4f84a01913782864676"
+      },
+      "p60": {
+        "a": 1.1186053395021356,
+        "b": -6.226284145081627,
+        "served_a": 1.0169782457791356,
+        "served_b": -6.397412256436702,
+        "payload": "tornado_v3.json",
+        "payload_sha256": "9005905f08b71b640a8e9dfe143be93e9ecee2606740c9a361f6c1999f75ac79"
+      },
+      "p60_w": {
+        "a": 1.0681296534661402,
+        "b": -6.345613713334546,
+        "served_a": 1.0059279986219851,
+        "served_b": -6.390856370704651,
+        "payload": "tornado_v3_w.json",
+        "payload_sha256": "05a06c843c87c99e10e95bfea8f7d542b9d9e5ec14151cfe4dc1252715b3a4ba"
+      },
+      "p90": {
+        "a": 1.1105434631672604,
+        "b": -6.196455112526138,
+        "served_a": 1.012410296694961,
+        "served_b": -6.219510416751649,
+        "payload": "tornado_v3_w_90.json",
+        "payload_sha256": "58208efc4bb403bb62f6fe630581588c1342eeaf0ccde867c180bafbadca74fa"
+      }
+    }
+  }
+}
